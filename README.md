@@ -32,3 +32,5 @@ Pedírselos a Claude ("cambia el texto de Curriculum…"), o editar directamente
 El respaldo completo (base de datos, export XML, medios, tema) **no** está en este repo
 porque el repo es público y la base de datos contiene datos privados. Ver el mensaje de
 la migración para su ubicación.
+
+Publicación automática: cada push a `main` se publica solo en Cloudflare Pages.
