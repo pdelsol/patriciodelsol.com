@@ -141,7 +141,8 @@ Click the help icon above to learn more.
 
 }
 		</style>
-	</head>
+	<link rel="stylesheet" href="/css/formulario.css?v=2" type="text/css" media="all" />
+</head>
 <body class="page-template-default page page-id-238">
 
 <div id="sidebar" class="sidebar sidebar-visible-pro">
@@ -216,13 +217,15 @@ Click the help icon above to learn more.
 <input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f109-p238-o1" />
 <input type="hidden" name="_wpcf7_container_post" value="238" />
 </div>
-<div class="contact-fields-pro">
-<span class="wpcf7-form-control-wrap nombre"><input type="text" name="nombre" value="Nombre" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" /></span><span class="wpcf7-form-control-wrap apellido"><input type="text" name="apellido" value="Apellido" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" /></span><span class="wpcf7-form-control-wrap mail"><input type="email" name="mail" value="Mail" size="40" class="wpcf7-form-control wpcf7-text wpcf7-email wpcf7-validates-as-required wpcf7-validates-as-email" aria-required="true" aria-invalid="false" /></span>
+<div class="fr-grid">
+<div class="fr-campo"><label for="fr-nombre">Nombre <span aria-hidden="true">*</span></label><span class="wpcf7-form-control-wrap nombre"><input type="text" name="nombre" id="fr-nombre" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" autocomplete="given-name" aria-required="true" aria-invalid="false" placeholder="Tu nombre" /></span></div>
+<div class="fr-campo"><label for="fr-apellido">Apellido <span aria-hidden="true">*</span></label><span class="wpcf7-form-control-wrap apellido"><input type="text" name="apellido" id="fr-apellido" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" autocomplete="family-name" aria-required="true" aria-invalid="false" placeholder="Tu apellido" /></span></div>
+<div class="fr-campo"><label for="fr-mail">Correo electrónico <span aria-hidden="true">*</span></label><span class="wpcf7-form-control-wrap mail"><input type="email" name="mail" id="fr-mail" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required wpcf7-email wpcf7-validates-as-email" autocomplete="email" aria-required="true" aria-invalid="false" placeholder="tu@correo.com" /></span></div>
+<div class="fr-campo"><label for="fr-empresa">Empresa <span aria-hidden="true">*</span></label><span class="wpcf7-form-control-wrap empresa"><input type="text" name="empresa" id="fr-empresa" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" autocomplete="organization" aria-required="true" aria-invalid="false" placeholder="Dónde trabajas" /></span></div>
+<div class="fr-campo"><label for="fr-cargo">Cargo <span aria-hidden="true">*</span></label><span class="wpcf7-form-control-wrap cargo"><input type="text" name="cargo" id="fr-cargo" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" autocomplete="organization-title" aria-required="true" aria-invalid="false" placeholder="Tu cargo" /></span></div>
+<div class="fr-campo"><label for="fr-pais">País <span aria-hidden="true">*</span></label><span class="wpcf7-form-control-wrap pais"><input type="text" name="pais" id="fr-pais" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" autocomplete="country-name" aria-required="true" aria-invalid="false" placeholder="Tu país" /></span></div>
 </div>
-<div class="contact-fields-pro">
-<span class="wpcf7-form-control-wrap empresa"><input type="text" name="empresa" value="Empresa" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" /></span><span class="wpcf7-form-control-wrap cargo"><input type="text" name="cargo" value="Cargo" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" /></span><span class="wpcf7-form-control-wrap pais"><input type="text" name="pais" value="País" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" /></span>
-</div>
-<p><input type="submit" value="Enviar" class="wpcf7-form-control wpcf7-submit" /></p>
+<div class="fr-acciones"><input type="submit" value="Enviar" class="wpcf7-form-control wpcf7-submit" /><p class="fr-nota">* Todos los campos son obligatorios.</p></div>
 <div class="wpcf7-response-output wpcf7-display-none"></div></form></div>
 </div>
 </div>
