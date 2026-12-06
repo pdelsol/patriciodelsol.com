@@ -69,3 +69,13 @@
 
 
 }
+
+/* Menú lateral: mínimo 300px para que los ítems no se corten (iPad horizontal) */
+@media only screen and (min-width: 959px) {
+	#sidebar, body:before { width: max(20%, 300px); }
+	#main, footer, #page-title, #pro-home-slider, #homepage-widgets, #widget-area { margin-left: max(20%, 300px); }
+}
+@media only screen and (min-width: 959px) and (max-width: 1190px) {
+	#sidebar, body:before { width: max(25%, 300px); }
+	#main, footer, #page-title, #pro-home-slider, #homepage-widgets, #widget-area { margin-left: max(25%, 300px); }
+}
