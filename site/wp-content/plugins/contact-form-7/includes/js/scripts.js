@@ -52,8 +52,7 @@
 
 
 
-// (El antiguo envío a /app/lp/registro.php se reemplazó: ahora el registro se guarda
-// en la base de datos de Cloudflare desde /wp-json/contact-form-7/.../feedback)
+// (Se quitó el antiguo envío a /app/lp/registro.php: el formulario solo envía el e-mail)
 
 
 
