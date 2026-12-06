@@ -1,0 +1,71 @@
+/* Colores y ajustes del tema (antes inline desde el personalizador de WordPress) */
+
+	body #logo, body #logo img {width:174px;margin-right:20px;}
+
+	#sidebar, body:before, #sidebar-padding, .show-hide-pro { background-color:#003d51; }
+	body { background:#ffffff; }
+	footer { background-color:#f2f2f4; }
+	body ul.page-numbers span.current, body ul.page-numbers a:hover { background:#46a8c4; border-color:#46a8c4;}
+	.contact-info i:hover {background:#46a8c4; border-color: #46a8c4;}
+	#comments #respond input:focus, #comments #respond textarea:focus, body .wpcf7 input:focus, #respond input:focus, body .wpcf7 textarea:focus, body #respond textarea:focus {border-color: #46a8c4;}
+	.skill-synopsis {background-color: #46a8c4;}
+	.resume-timeline .event .event-container.job, .resume-timeline .event .job.event-container:before  {background: #46a8c4;}			
+	input#submit-pro, body #main input.button, body #main button.button, body #main a.button, body #main #respond input#submit, body a.progression-button, body input#submit, body a.ls-sc-button.default { border:2px solid #d9d9d9; background:#ffffff;}
+	body .light-fonts-pro a.ls-sc-button:hover {border-color: #46a8c4;}
+	input#submit-pro:hover, body #main button.button:hover, body #main a.button:hover, footer .tagcloud a:hover, #navigation-sidebar-pro .tagcloud a:hover, body #main #respond input#submit:hover, body a.progression-button:hover, body input.wpcf7-submit:hover, body input#submit, body a.ls-sc-button:hover {background:#46a8c4; border-color:#46a8c4;}	
+	body #main button.button:hover, body #main a.button:hover, footer .tagcloud a:hover, #navigation-sidebar-pro .tagcloud a:hover, body #main #respond input#submit:hover, body a.progression-button:hover, body input.wpcf7-submit:hover, body input#submit, body a.ls-sc-button.default:hover { background:#46a8c4; border-color:#46a8c4;}	
+	#pro-home-slider .button-synopsis a, body a.ls-sc-button.secondary {background:#46a8c4; border-color:#46a8c4;}
+	body a.ls-sc-button.secondary:hover {background-color: #ffffff; border-color: #46a8c4;}
+	.tags-pro a:hover {border-color:#46a8c4;}	
+	body .ls-sc-toggle .ls-sc-toggle-trigger.active:before {background-color: #46a8c4;}
+	body .ls-sc-toggle .ls-sc-toggle-container a.ls-sc-button.secondary:hover {border-color: #46a8c4;} 
+
+	
+	
+
+	body, body .isotope-title-index { color:#717171; }
+	h1, h2, h3, h4, h1 a, h2 a, h3 a, h4 a { color:#5b676a; }
+	h5, h6, h5 a, h6 a { color:#003d51; opacity:0.7; }
+	a { color:#46a8c4; }
+	a:hover, h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover, h6 a:hover { color:#46a8c4; }
+	#page-title h1, #page-title .meta-portfolio a { color:#ffffff;}
+	body a.ls-sc-button.default span, input#submit-pro, body #main input.button, body #main button.button, body #main a.button, body #main #respond input#submit, body a.progression-button, body input#submit, body a.ls-sc-button.default { color:#313131; }
+	body a.ls-sc-button.default:hover span { color:#ffffff; }
+	#pro-home-slider .button-synopsis a, body a.ls-sc-button.secondary {color:#ffffff;}
+	body a.ls-sc-button.secondary:hover {color: #46a8c4;}
+	body .sf-menu a { color:#ffffff; }
+	.sf-menu li.sfHover li li a, .sf-menu li.sfHover li li a:visited, .sf-menu li.sfHover li li li a, .sf-menu li.sfHover li li li a:visited, .sf-menu li.sfHover li li li li a, .sf-menu li.sfHover li li li li a:visited, .sf-menu a:hover, .sf-menu a:hover, .sf-menu li a:hover, .sf-menu a:hover, .sf-menu a:visited:hover, .sf-menu li.sfHover a, .sf-menu li.sfHover a:visited, .sf-menu li.current-menu-item a {  color:#ffffff; font-family:OpenSans-Light;font-size:14px;  }
+	.sf-menu li li:hover, .sf-menu li li.sfHover, .sf-menu li li a:focus, .sf-menu li li a:hover, .sf-menu li li a:active, .sf-menu li li.sfHover a, .sf-menu li.sfHover li a:visited:hover, .sf-menu li li:hover a:visited, .sf-menu li li li:hover, .sf-menu li li li.sfHover, .sf-menu li li li a:focus, .sf-menu li li li a:hover, .sf-menu li li li a:active, .sf-menu li li li.sfHover a, .sf-menu li li.sfHover li a:visited:hover, .sf-menu li li li:hover a:visited,	.sf-menu li li li li:hover, .sf-menu li li li li.sfHover, .sf-menu li li li li a:focus, .sf-menu li li li li a:hover, .sf-menu li li li li a:active, .sf-menu li li li li.sfHover a, .sf-menu li li li.sfHover li a:visited:hover, .sf-menu li li li li:hover a:visited, .sf-menu li li li li li:hover, .sf-menu li li li li li.sfHover, .sf-menu li li li li li a:focus, .sf-menu li li li li li a:hover, .sf-menu li li li li li a:active, .sf-menu li li li li li.sfHover a, .sf-menu li li li li.sfHover li a:visited:hover, .sf-menu li li li li li:hover a:visited {  color:#ffffff; }
+	body #main button.button:hover, body #main a.button:hover, footer .tagcloud a:hover, #navigation-sidebar-pro .tagcloud a:hover, body #main #respond input#submit:hover, body a.progression-button:hover, body input.wpcf7-submit:hover, body input#submit, body a.ls-sc-button.default:hover {color:#ffffff;}
+	.home-subtitle {color: #46a8c4; font-weight: 300;}
+	.entry-date {color: #46a8c4;}
+	.chart-text-pro {color: #46a8c4;}
+	#filters .btn:active, #filters .btn.is-checked {border-bottom: 5px solid #46a8c4; color: #46a8c4;}
+	body .ls-sc-toggle h3.ls-sc-toggle-trigger:hover  {color: #46a8c4;}
+	body .ls-sc-toggle h3.ls-sc-toggle-trigger.active {color: #46a8c4;}	
+	input#submit-pro:hover, body #main button.button:hover, body #main a.button:hover, footer .tagcloud a:hover, #navigation-sidebar-pro .tagcloud a:hover, body #main #respond input#submit:hover, body a.progression-button:hover, body input.wpcf7-submit:hover, body input#submit, body a.ls-sc-button:hover {color:#ffffff;}	
+	
+	
+
+/* CSS adicional */
+@media only screen and (min-width:421px) { 
+ .alignleft{
+ width: 200px;
+ margin-bottom:120px;
+ }
+
+ .content-container-pro{
+	height:380px;
+	margin-bottom:30px
+}
+
+}
+@media only screen and (max-width:420px) { 
+ .alignleft{
+ width: 100%;
+ margin-bottom:20px;
+ }
+
+
+
+}

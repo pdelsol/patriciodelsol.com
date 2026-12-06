@@ -5,7 +5,7 @@ bodyClass: "home page-template page-template-homepage-slider page-template-homep
 pageId: 149
 current: 0
 permalink: "/"
-scriptsExtra: "\t\t\t<script type=\"text/javascript\">\n\t\t\t\tfunction revslider_showDoubleJqueryError(sliderID) {\n\t\t\t\t\tvar errorMessage = \"Revolution Slider Error: You have some jquery.js library include that comes after the revolution files js include.\";\n\t\t\t\t\terrorMessage += \"<br> This includes make eliminates the revolution slider libraries, and make it not work.\";\n\t\t\t\t\terrorMessage += \"<br><br> To fix it you can:<br>&nbsp;&nbsp;&nbsp; 1. In the Slider Settings -> Troubleshooting set option:  <strong><b>Put JS Includes To Body</b></strong> option to true.\";\n\t\t\t\t\terrorMessage += \"<br>&nbsp;&nbsp;&nbsp; 2. Find the double jquery.js include and remove it.\";\n\t\t\t\t\terrorMessage = \"<span style='font-size:16px;color:#BC0C06;'>\" + errorMessage + \"</span>\";\n\t\t\t\t\t\tjQuery(sliderID).show().html(errorMessage);\n\t\t\t\t}\n\t\t\t</script>\n\t\t\t"
+slider: true
 ---
 	<div id="pro-home-slider">
 <div id="rev_slider_1_1_wrapper" class="rev_slider_wrapper fullwidthbanner-container" data-source="gallery" style="margin:0px auto;background:#afafb1;padding:0px;margin-top:0px;margin-bottom:0px;">
@@ -14,7 +14,7 @@ scriptsExtra: "\t\t\t<script type=\"text/javascript\">\n\t\t\t\tfunction revslid
 <ul>	<!-- SLIDE  -->
 	<li data-index="rs-1" data-transition="fade" data-slotamount="7" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="580"  data-thumb="/images/2017-11-08-foto-home-1-100x50.jpg"  data-delay="2220"  data-rotate="0"  data-saveperformance="off"  data-title="Slide 1" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
 		<!-- MAIN IMAGE -->
-		<img src="/wp-content/plugins/revslider/admin/assets/images/dummy.png"  alt="" title="foto_home"  width="2000" height="1335" data-lazyload="/images/2017-11-08-foto-home-1.jpg" data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
+		<img src="/assets/revslider/dummy.png"  alt="" title="foto_home"  width="2000" height="1335" data-lazyload="/images/2017-11-08-foto-home-1.jpg" data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
 		<!-- LAYERS -->
 
 		<!-- LAYER NR. 1 -->
@@ -89,7 +89,7 @@ scriptsExtra: "\t\t\t<script type=\"text/javascript\">\n\t\t\t\tfunction revslid
 	<!-- SLIDE  -->
 	<li data-index="rs-3" data-transition="fade" data-slotamount="7" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="570"  data-thumb="/images/2017-11-08-foto-home3-100x50.jpg"  data-delay="2350"  data-rotate="0"  data-saveperformance="off"  data-title="Slide 3" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
 		<!-- MAIN IMAGE -->
-		<img src="/wp-content/plugins/revslider/admin/assets/images/dummy.png"  alt="" title="foto_home3"  width="1138" height="761" data-lazyload="/images/2017-11-08-foto-home3.jpg" data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
+		<img src="/assets/revslider/dummy.png"  alt="" title="foto_home3"  width="1138" height="761" data-lazyload="/images/2017-11-08-foto-home3.jpg" data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
 		<!-- LAYERS -->
 
 		<!-- LAYER NR. 4 -->
@@ -207,7 +207,7 @@ scriptsExtra: "\t\t\t<script type=\"text/javascript\">\n\t\t\t\tfunction revslid
 	<!-- SLIDE  -->
 	<li data-index="rs-8" data-transition="fade" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="300"  data-thumb="/images/2026-12-02-trilogia-2.jpg"  data-rotate="0"  data-saveperformance="off"  data-title="Slide" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
 		<!-- MAIN IMAGE -->
-		<img src="/wp-content/plugins/revslider/admin/assets/images/dummy.png"  alt="" title="Trilogia"  width="3000" height="1688" data-lazyload="/images/2026-12-02-trilogia-2.jpg" data-bgposition="center center" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
+		<img src="/assets/revslider/dummy.png"  alt="" title="Trilogia"  width="3000" height="1688" data-lazyload="/images/2026-12-02-trilogia-2.jpg" data-bgposition="center center" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
 		<!-- LAYERS -->
 	</li>
 </ul>
@@ -238,11 +238,11 @@ var revapi1,
 tpj.noConflict();			
 tpj(document).ready(function() {
 	if(tpj("#rev_slider_1_1").revolution == undefined){
-		revslider_showDoubleJqueryError("#rev_slider_1_1");
+		console.error("Revolution Slider no cargó");
 	}else{
 		revapi1 = tpj("#rev_slider_1_1").show().revolution({
 			sliderType:"standard",
-			jsFileLocation:"/wp-content/plugins/revslider/public/assets/js/",
+			jsFileLocation:"/assets/revslider/js/",
 			sliderLayout:"auto",
 			dottedOverlay:"none",
 			delay:9000,

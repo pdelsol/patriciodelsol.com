@@ -12,16 +12,16 @@ sin base de datos, sin admin, sin PHP. Solo archivos HTML/CSS/JS/imágenes.
 | `src/_includes/interior.njk` | Cabecera con foto + título de las páginas interiores. |
 | `src/_includes/hero-home.html` | El slider de la portada. |
 | `src/_data/columnas.json` | **La lista de "Columnas, cartas y artículos".** Una entrada por columna. |
-| `static/` | Archivos que se publican tal cual: CSS, JS, imágenes, PDFs (`static/wp-content/uploads/...`). |
+| `static/` | Archivos que se publican tal cual. `static/images/` (todas las imágenes, `AAAA-MM-DD-nombre.jpg`), `static/archivos/` (PDFs), `static/assets/` (CSS y JS: `tema/`, `revslider/`, `formulario/`, `jquery/`, `sitio.css` con los colores y ajustes propios). |
 | `functions/` + `mailer/` | El formulario de *Ganar por Suerte*: envía un e-mail a pdelsolg@gmail.com. |
 | `_site/` | El sitio generado (no se guarda en git; lo crea Cloudflare en cada publicación). |
 
 ### Agregar una columna nueva
 
-1. Subir la imagen a `static/wp-content/uploads/AAAA/MM/`.
+1. Subir la imagen a `static/images/` con nombre `AAAA-MM-DD-titulo.jpg`.
 2. Agregar al **comienzo** de `src/_data/columnas.json`:
    ```json
-   { "id": "NombreCorto", "titulo": "Título de la columna", "fecha": "diciembre 2026", "archivo": "/wp-content/uploads/2026/12/archivo.jpg" },
+   { "id": "NombreCorto", "titulo": "Título de la columna", "fecha": "diciembre 2026", "archivo": "/images/2026-12-06-titulo.jpg" },
    ```
 
 ### Probar en el computador
