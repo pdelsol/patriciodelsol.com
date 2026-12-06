@@ -52,22 +52,8 @@
 
 
 
-// alert("Antes OK");
-
-                 $.ajax( {
-                         type : 'POST',
-                         url : '/app/lp/registro.php',
-                         data : $('#frmRegistro').serialize(),
-                         success : function(returnData) {
-                         if (returnData == "OK") {
-//                       alert("OK.");
-                                }
-                                else
-                                {
-                                alert("Error en ingreso de datos.");
-                                }
-                        }
-                        } );
+// (El antiguo envío a /app/lp/registro.php se reemplazó: ahora el registro se guarda
+// en la base de datos de Cloudflare desde /wp-json/contact-form-7/.../feedback)
 
 
 

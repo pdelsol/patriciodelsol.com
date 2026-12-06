@@ -34,3 +34,9 @@ porque el repo es público y la base de datos contiene datos privados. Ver el me
 la migración para su ubicación.
 
 Publicación automática: cada push a `main` se publica solo en Cloudflare Pages.
+
+## Registros del formulario "Ganar por Suerte"
+
+Cada envío (1) se guarda en la base de datos Cloudflare D1 `patriciodelsol-registros`, tabla `registros`,
+y (2) llega por e-mail a pdelsolg@gmail.com. Para verlos: Cloudflare → Storage & Databases → D1 →
+patriciodelsol-registros → Console: `SELECT * FROM registros ORDER BY id DESC;`
