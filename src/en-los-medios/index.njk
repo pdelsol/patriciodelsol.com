@@ -1,0 +1,14 @@
+---
+layout: interior.njk
+title: "Columnas, cartas y artículos &#8211; Patricio Del Sol"
+bodyClass: "page-template page-template-page-interiores page-template-page-interiores-php page page-id-486"
+pageId: 486
+current: 488
+noClearfix: true
+permalink: "/en-los-medios/"
+heroImage: "/wp-content/uploads/2017/11/fotos_en_los_medios_final-1500x698.jpg"
+h1: ""
+---
+	<p class="subtitulo-pagina-videos">Revisa las publicaciones:</p>
+{% for c in columnas %}<p id="{{ c.id }}" class="parrafo-pagina-en-los-medios">{{ c.titulo | safe }}{% if c.fecha %}, {{ c.fecha }}{% endif %}<span style="font-family: OpenSans-Bold; font-size: 16px; color: #46a8c4;"> | <a href="{{ c.archivo }}" target="_blank" rel="noopener"> Ver</a></span></p>
+{% endfor %}			<div class="clearfix"></div>

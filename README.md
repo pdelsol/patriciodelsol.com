@@ -3,29 +3,38 @@
 Sitio estático de Patricio del Sol. Reemplaza al antiguo WordPress (DigitalOcean):
 sin base de datos, sin admin, sin PHP. Solo archivos HTML/CSS/JS/imágenes.
 
-## Estructura
+## Estructura (Eleventy)
 
 | Carpeta | Qué es |
 |---|---|
-| `site/` | **El sitio.** Lo que se publica tal cual. Cada página es `site/<ruta>/index.html`. |
-| `site/wp-content/uploads/` | Imágenes y archivos (mismas rutas que en WordPress, así no se rompe ningún link). |
-| `functions/` | Única parte "dinámica": recibe el formulario de *Ganar por Suerte* (Cloudflare Pages Function). |
-| `mailer/` | Worker de Cloudflare que envía ese formulario por e-mail (Email Routing). |
-| `scripts/wp_to_static.py` | Script usado una sola vez para convertir la copia del WordPress en `site/`. |
+| `src/<ruta>/index.html` | **El contenido de cada página.** Arriba, entre `---`, sus datos: título, foto de cabecera, título grande (`h1`). Abajo, el HTML propio de la página. |
+| `src/_includes/base.njk` | Lo común a todas las páginas: `<head>`, menú lateral, contacto (LinkedIn, X, Instagram), pie y scripts. Cambiar algo aquí cambia el sitio entero. |
+| `src/_includes/interior.njk` | Cabecera con foto + título de las páginas interiores. |
+| `src/_includes/hero-home.html` | El slider de la portada. |
+| `src/_data/columnas.json` | **La lista de "Columnas, cartas y artículos".** Una entrada por columna. |
+| `static/` | Archivos que se publican tal cual: CSS, JS, imágenes, PDFs (`static/wp-content/uploads/...`). |
+| `functions/` + `mailer/` | El formulario de *Ganar por Suerte*: envía un e-mail a pdelsolg@gmail.com. |
+| `_site/` | El sitio generado (no se guarda en git; lo crea Cloudflare en cada publicación). |
+
+### Agregar una columna nueva
+
+1. Subir la imagen a `static/wp-content/uploads/AAAA/MM/`.
+2. Agregar al **comienzo** de `src/_data/columnas.json`:
+   ```json
+   { "id": "NombreCorto", "titulo": "Título de la columna", "fecha": "diciembre 2026", "archivo": "/wp-content/uploads/2026/12/archivo.jpg" },
+   ```
+
+### Probar en el computador
+
+```
+npm install
+npm start        # abre http://localhost:8080 y recarga al guardar
+```
 
 ## Hosting
 
-Cloudflare Pages (proyecto `patriciodelsol`), conectado a este repo de GitHub, igual que danilorca.com.
-Cada push a `main` publica el sitio automáticamente; cada otra rama genera una vista previa.
-
-- Comando de build: *(ninguno)*
-- Carpeta de salida: `site`
-- Binding de servicio: `MAILER` → Worker `patriciodelsol-mailer`
-
-## Cómo hacer cambios
-
-Pedírselos a Claude ("cambia el texto de Curriculum…"), o editar directamente el
-`index.html` de la página en `site/`. Al hacer push a `main`, queda publicado en ~1 minuto.
+Cloudflare Pages (proyecto `patriciodelsol`), conectado a este repo. Cada push a `main` se publica solo.
+Comando de build: `npm run build` · Carpeta de salida: `_site` · Node 22.
 
 ## Respaldo del WordPress
 
@@ -33,5 +42,4 @@ El respaldo completo (base de datos, export XML, medios, tema) **no** está en e
 porque el repo es público y la base de datos contiene datos privados. Ver el mensaje de
 la migración para su ubicación.
 
-Publicación automática: cada push a `main` se publica solo en Cloudflare Pages.
 
