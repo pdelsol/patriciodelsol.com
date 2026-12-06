@@ -8,9 +8,9 @@ const FIELDS = ["nombre", "apellido", "mail", "empresa", "cargo", "pais"];
 const MSG = {
   ok: "Tus datos fueron enviados satisfactoriamente.  Gracias.",
   validation: "Error.  Por favor revisa que todos los datos estén completos.",
-  required: "Please fill in the required field.",
-  email: "Email address seems invalid.",
-  failed: "Failed to send your message. Please try later or contact the administrator by another method.",
+  required: "Este campo es obligatorio.",
+  email: "Ingresa un correo válido.",
+  failed: "No pudimos enviar tus datos. Por favor inténtalo más tarde.",
 };
 
 export async function onRequestPost({ request, env, params }) {

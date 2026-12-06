@@ -98,3 +98,5 @@ body #frmRegistro input.wpcf7-submit:focus-visible { outline: none; box-shadow: 
 @media (min-width: 761px) and (max-width: 980px) {
 	#frmRegistro .fr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+/* El contenedor heredado tenía alto fijo (380px) y cortaba el formulario nuevo */
+body .content-container-pro.fr-seccion { height: auto; margin-bottom: 0; padding-bottom: 50px; }
