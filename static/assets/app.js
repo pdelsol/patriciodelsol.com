@@ -170,20 +170,25 @@
       if (!visor.open) { visor.showModal(); document.body.classList.add("menu-abierto"); }
       history.replaceState(null, "", location.pathname + location.search + "#" + li.id);
     };
-    // Tocar la imagen la amplía (máximo 2x su tamaño en pantalla); tocar otra vez la reduce
+    // La imagen nunca se muestra a más de 2x su tamaño real (para que no se pixele).
+    // Tocarla la amplía hasta ese máximo; tocar otra vez la reduce.
     const zona = $("[data-visor-zona]", visor);
     let ampliada = false;
+    const maximo = () => img.naturalWidth * 2;
+    const puedeAmpliar = () => maximo() > img.getBoundingClientRect().width + 8;
     const setZoom = (on, base) => {
       ampliada = on;
-      img.style.width = on ? base * 2 + "px" : "";
-      img.style.maxWidth = on ? "none" : "";
-      img.classList.toggle("cursor-zoom-in", !on);
+      img.style.width = on ? Math.min(base * 2, maximo()) + "px" : "";
+      img.style.maxWidth = on ? "none" : (img.naturalWidth ? Math.min(maximo(), 1152) + "px" : "");
+      img.classList.toggle("cursor-zoom-in", !on && img.naturalWidth > 0 && puedeAmpliar());
       img.classList.toggle("cursor-zoom-out", on);
       zona.classList.toggle("justify-center", !on);
     };
+    img.addEventListener("load", () => setZoom(false));
     img.addEventListener("click", (e) => {
       const r = img.getBoundingClientRect();
       const fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+      if (!ampliada && !puedeAmpliar()) return;
       setZoom(!ampliada, r.width);
       if (ampliada) { // centrar donde se tocó
         zona.scrollLeft = fx * img.offsetWidth - zona.clientWidth / 2;
