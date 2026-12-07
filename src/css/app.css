@@ -3,6 +3,9 @@
 
 @source "../";
 
+/* Pantallas bajas (notebooks, iPad horizontal): menú lateral más compacto */
+@custom-variant bajo (@media (max-height: 860px));
+
 /* Colores y tipografía del sitio (los mismos de siempre) */
 @theme {
   --font-sans: "Open Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -108,3 +111,8 @@ body.menu-abierto { overflow: hidden; }
 /* Diálogo para ver columnas */
 dialog.visor::backdrop { background: rgb(0 34 48 / 0.85); backdrop-filter: blur(4px); }
 dialog.visor[open] { animation: aparecer 0.25s ease both; }
+
+/* Barra de scroll del menú lateral: delgada y del color del menú */
+.menu-scroll { scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / 0.25) transparent; }
+.menu-scroll::-webkit-scrollbar { width: 6px; }
+.menu-scroll::-webkit-scrollbar-thumb { background: rgb(255 255 255 / 0.25); border-radius: 3px; }
