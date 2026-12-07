@@ -8,4 +8,13 @@ permalink: "/talleres-de-estrategia/"
 ---
 <p>En la actualidad está dedicado a la consultoría en estrategia aprovechando la experiencia de haber asesorado en el diseño e implementación de las estrategias de numerosas empresas y organizaciones chilenas, negocios grandes y pequeños, en prácticamente todas las industrias relevantes. Estas organizaciones incluyen: Canal 13, Cocha, MITTA, Hertz, Hortifrut, Chiquita-Enza, Forestal Arauco, CMPC Maderas, Siena Constructora e Inmobiliaria, Constructora Axis, Icafal, Asfaltos Chilenos, Cintac, Schaffner, Aguas Patagonia, Chilquinta, Codigas/Agrogas/Enagas, BankBoston, Banco del Desarrollo, Redbanc, Financiera Atlas, Aseguradora Magallanes, Presto, DIN, Rochet, Duomo, Salcobrand, Modella Group, Küpfer, Trendy, Assa Abloy, Solucorp, Viña Viu Manent, Tonelería Nacional, Escuela de Ingeniería UC, Dictuc, Conicyt, Fundación Arturo López Pérez, Servicio Médico de la Cámara Chilena de la Construcción, Ferronor, Drillco, Codelco El Teniente, Anglo American, y ENAP (líneas de negocio: Energía y Servicios, Exploración y Producción, Refinería y Logística, RPC, y Sipetrol).</p>
 
-<figure class="not-prose mt-12 rounded-2xl bg-white p-4 ring-1 ring-slate-200 sm:p-8"><img src="/images/2017-11-15-logos-talleres-de-estrategia2.jpg" alt="Logos de algunas de las organizaciones asesoradas" loading="lazy" class="mx-auto w-full max-w-3xl"></figure>
+<section class="not-prose mt-14" aria-labelledby="t-clientes">
+<h2 id="t-clientes" class="eyebrow">Algunas organizaciones asesoradas</h2>
+<ul class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+{%- for c in clientes %}
+<li class="group flex h-28 items-center justify-center rounded-2xl bg-white px-5 ring-1 ring-slate-200 transition duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:ring-celeste-500/50 sm:h-32">
+<img src="{{ c.archivo }}" alt="{{ c.nombre }}" title="{{ c.nombre }}" loading="lazy" style="height: {{ c.alto }}px" class="w-auto max-w-[85%] object-contain opacity-90 transition duration-300 group-hover:opacity-100 group-hover:scale-105">
+</li>
+{%- endfor %}
+</ul>
+</section>
