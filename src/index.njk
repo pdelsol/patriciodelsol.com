@@ -87,8 +87,32 @@ libros:
 	</div>
 </section>
 
+{# Últimas columnas #}
+<section aria-labelledby="t-columnas">
+	<div class="mx-auto max-w-6xl px-6 py-16 sm:px-10 lg:py-24">
+		<div class="revelar flex flex-wrap items-end justify-between gap-4">
+			<div>
+				<p class="eyebrow">En los medios</p>
+				<h2 id="t-columnas" class="mt-3 text-3xl font-light tracking-tight text-tinta-600 sm:text-4xl">Últimas columnas</h2>
+			</div>
+			<a href="/en-los-medios/" class="inline-flex items-center gap-2 font-semibold text-celeste-600 transition hover:gap-3 hover:text-marino-900">Ver las {{ columnas.length }} publicaciones {{ icono("flecha", "size-4") }}</a>
+		</div>
+		<ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+		{%- for c in columnas %}{% if loop.index <= 6 %}
+			<li class="revelar" style="transition-delay: {{ (loop.index0 % 3) * 90 }}ms">
+				<a href="/en-los-medios/#{{ c.id }}" class="group flex h-full flex-col rounded-2xl bg-white p-6 ring-1 ring-slate-200 transition duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:ring-celeste-500/60">
+					<span class="text-sm capitalize text-tinta-500">{{ c.fecha }}</span>
+					<span class="mt-2 block flex-1 text-lg font-semibold leading-snug text-marino-900 [&_br]:hidden">{{ c.titulo | safe }}</span>
+					<span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-celeste-600">Leer {{ icono("flecha", "size-4 transition group-hover:translate-x-1") }}</span>
+				</a>
+			</li>
+		{% endif %}{%- endfor %}
+		</ul>
+	</div>
+</section>
+
 {# Clases en video #}
-<section class="mx-auto max-w-6xl px-6 py-16 sm:px-10 lg:py-24" aria-labelledby="t-clases">
+<section class="border-t border-slate-200" aria-labelledby="t-clases"><div class="mx-auto max-w-6xl px-6 py-16 sm:px-10 lg:py-24">
 	<div class="revelar">
 		<p class="eyebrow">Gratis en video</p>
 		<h2 id="t-clases" class="mt-3 text-3xl font-light tracking-tight text-tinta-600 sm:text-4xl">Clases</h2>
@@ -112,28 +136,5 @@ libros:
 		</li>
 	{%- endfor %}
 	</ul>
-</section>
+</div></section>
 
-{# Últimas columnas #}
-<section class="border-t border-slate-200" aria-labelledby="t-columnas">
-	<div class="mx-auto max-w-6xl px-6 py-16 sm:px-10 lg:py-24">
-		<div class="revelar flex flex-wrap items-end justify-between gap-4">
-			<div>
-				<p class="eyebrow">En los medios</p>
-				<h2 id="t-columnas" class="mt-3 text-3xl font-light tracking-tight text-tinta-600 sm:text-4xl">Últimas columnas</h2>
-			</div>
-			<a href="/en-los-medios/" class="inline-flex items-center gap-2 font-semibold text-celeste-600 transition hover:gap-3 hover:text-marino-900">Ver las {{ columnas.length }} publicaciones {{ icono("flecha", "size-4") }}</a>
-		</div>
-		<ul class="mt-10 grid gap-4 md:grid-cols-3">
-		{%- for c in columnas | batch(4) | first %}{% if loop.index <= 3 %}
-			<li class="revelar" style="transition-delay: {{ loop.index0 * 90 }}ms">
-				<a href="/en-los-medios/#{{ c.id }}" class="group flex h-full flex-col rounded-2xl bg-white p-6 ring-1 ring-slate-200 transition duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:ring-celeste-500/60">
-					<span class="text-sm capitalize text-tinta-500">{{ c.fecha }}</span>
-					<span class="mt-2 block flex-1 text-lg font-semibold leading-snug text-marino-900 [&_br]:hidden">{{ c.titulo | safe }}</span>
-					<span class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-celeste-600">Leer {{ icono("flecha", "size-4 transition group-hover:translate-x-1") }}</span>
-				</a>
-			</li>
-		{% endif %}{%- endfor %}
-		</ul>
-	</div>
-</section>
