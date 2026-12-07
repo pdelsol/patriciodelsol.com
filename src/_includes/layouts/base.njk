@@ -42,7 +42,7 @@
 
 {# Menú lateral: fijo en escritorio, deslizable en móvil/tablet #}
 <aside id="menu-lateral" class="fixed inset-y-0 left-0 z-50 flex w-[min(20rem,86vw)] -translate-x-full flex-col bg-marino-900 text-white shadow-2xl transition-transform duration-300 ease-out lg:w-sidebar lg:translate-x-0 lg:shadow-none" aria-label="Menú principal" data-menu>
-	<div class="flex items-center justify-between border-b border-white/10 px-6 py-4 lg:justify-end lg:px-7 lg:py-5 bajo:lg:py-3">
+	<div class="flex items-center justify-between border-b border-white/10 px-5 py-4 lg:justify-end lg:px-5 lg:py-5 bajo:lg:py-3">
 		<a href="/" class="block rounded-lg transition hover:opacity-90" aria-label="Inicio: {{ sitio.nombre }}">
 			<img src="/images/2017-11-08-logo.png" alt="{{ sitio.nombre }}, {{ sitio.subtitulo }}" width="388" height="194" class="h-auto w-36 lg:w-40 bajo:lg:w-32">
 		</a>
@@ -50,13 +50,13 @@
 			<span class="sr-only">Cerrar menú</span>{{ icono("cerrar", "size-6") }}
 		</button>
 	</div>
-	<nav class="menu-scroll flex-1 overflow-y-auto overscroll-contain px-3 py-4 lg:px-4 lg:py-5 bajo:lg:py-3" aria-label="Secciones">
+	<nav class="menu-scroll flex-1 overflow-y-auto overscroll-contain px-2 py-4 lg:px-2.5 lg:py-5 bajo:lg:py-3" aria-label="Secciones">
 		<ul class="space-y-0.5 lg:text-right">
 		{%- for item in menu %}
 			{%- set activo = seccionActual == item.url %}
 			<li>
 				<a href="{{ item.url }}" {% if activo %}aria-current="page"{% endif %}
-				   class="group relative block rounded-lg px-4 py-2 text-[0.95rem] leading-snug bajo:py-1.5 bajo:text-[0.9rem] tracking-wide transition {% if activo %}bg-white/10 font-semibold text-white{% else %}font-light text-white/85 hover:bg-white/5 hover:text-white{% endif %} {% if item.url == '/curriculum/' %}mt-3 italic bajo:mt-1{% endif %}">
+				   class="group relative block rounded-lg px-3 py-2 text-[0.95rem] leading-snug bajo:py-1.5 bajo:text-[0.9rem] tracking-wide transition {% if activo %}bg-white/10 font-semibold text-white{% else %}font-light text-white/85 hover:bg-white/5 hover:text-white{% endif %} {% if item.url == '/curriculum/' %}mt-3 italic bajo:mt-1{% endif %}">
 					<span class="absolute inset-y-2 left-0 w-1 rounded-full bg-celeste-500 transition-opacity lg:right-0 lg:left-auto {% if activo %}opacity-100{% else %}opacity-0 group-hover:opacity-60{% endif %}"></span>
 					{{ item.label }}
 				</a>
@@ -64,7 +64,7 @@
 		{%- endfor %}
 		</ul>
 	</nav>
-	<div class="border-t border-white/10 px-5 py-2.5 lg:px-6">
+	<div class="border-t border-white/10 px-3.5 py-2.5 lg:px-3.5">
 		<ul class="flex gap-2 lg:justify-end">
 		{%- for r in sitio.redes %}
 			<li><a href="{{ r.url }}" target="_blank" rel="noopener" class="inline-flex size-9 items-center justify-center rounded-full text-white/75 transition hover:bg-white/10 hover:text-white" aria-label="{{ r.nombre }}">{{ icono(r.icono, "size-[1.15rem]") }}</a></li>

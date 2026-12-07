@@ -25,7 +25,7 @@
   --color-gris-100: #f2f4f4;
 
   --container-lectura: 46rem;
-  --spacing-sidebar: 18rem;
+  --spacing-sidebar: 16rem;
 
   --animate-aparecer: aparecer 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   @keyframes aparecer {
