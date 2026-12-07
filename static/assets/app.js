@@ -94,43 +94,6 @@
     });
   }
 
-  /* ---------- Carrusel del inicio ---------- */
-  const carrusel = $("[data-carrusel]");
-  if (carrusel) {
-    const slides = $$("[data-slide]", carrusel);
-    const puntos = $$("[data-ir]", carrusel);
-    let i = 0, timer = null;
-    const ir = (n) => {
-      i = (n + slides.length) % slides.length;
-      slides.forEach((s, k) => {
-        s.setAttribute("aria-hidden", k === i ? "false" : "true");
-        $$("a", s).forEach((a) => (a.tabIndex = k === i ? 0 : -1));
-      });
-      puntos.forEach((p, k) => (k === i ? p.setAttribute("aria-current", "true") : p.removeAttribute("aria-current")));
-    };
-    const play = () => { if (!sinMovimiento) { clearInterval(timer); timer = setInterval(() => ir(i + 1), 7000); } };
-    const pausa = () => clearInterval(timer);
-    $("[data-next]", carrusel).addEventListener("click", () => (ir(i + 1), play()));
-    $("[data-prev]", carrusel).addEventListener("click", () => (ir(i - 1), play()));
-    puntos.forEach((p) => p.addEventListener("click", () => (ir(+p.dataset.ir), play())));
-    carrusel.addEventListener("mouseenter", pausa);
-    carrusel.addEventListener("mouseleave", play);
-    carrusel.addEventListener("focusin", pausa);
-    document.addEventListener("visibilitychange", () => (document.hidden ? pausa() : play()));
-    let tx = null;
-    carrusel.addEventListener("touchstart", (e) => ((tx = e.touches[0].clientX), pausa()), { passive: true });
-    carrusel.addEventListener("touchend", (e) => {
-      const d = e.changedTouches[0].clientX - tx;
-      if (Math.abs(d) > 40) ir(i + (d < 0 ? 1 : -1));
-      tx = null; play();
-    });
-    carrusel.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowRight") ir(i + 1);
-      if (e.key === "ArrowLeft") ir(i - 1);
-    });
-    ir(0); play();
-  }
-
   /* ---------- Video: carga YouTube solo al hacer clic ---------- */
   $$("[data-video]").forEach((caja) => {
     const btn = $("button", caja);

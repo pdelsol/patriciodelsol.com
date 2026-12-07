@@ -2,17 +2,6 @@
 layout: base.njk
 permalink: "/"
 hero: "/images/2017-11-08-foto-home-1.jpg"
-slides:
-  - imagen: "/images/2017-11-08-foto-home-1.jpg"
-    posicion: "object-[center_30%]"
-    texto: ["Profesor, Investigador y", "Consultor en Estrategia", "y Evaluación de Proyectos"]
-  - imagen: "/images/2017-11-08-foto-home3.jpg"
-    posicion: "object-[center_60%]"
-    texto: ["Ingeniero Civil PUC", "M.Sc. in Engineering-Economic Systems", "M.A. in Economics", "Ph.D. in Engineering-Economic Systems", "Stanford University"]
-    chico: true
-  - imagen: "/images/2026-12-02-trilogia-2.jpg"
-    posicion: "object-contain bg-white"
-    enlace: { url: "/efecto-red/", texto: "Conoce los libros" }
 libros:
   - { url: "/efecto-red/", titulo: "Efecto Red 2027", portada: "/images/2026-12-02-portada-1.jpg", nota: "Amazon KDP, 2027" }
   - { url: "/ganar-sin-competir-legitimamente/", titulo: "Ganar Sin Competir (Legítimamente)", portada: "/images/2020-09-22-libro-ganar-sin-competir-1.jpg", nota: "#1 Best Seller Amazon" }
@@ -20,44 +9,37 @@ libros:
 ---
 {% from "iconos.njk" import icono %}
 
-{# Carrusel #}
-<section class="relative isolate overflow-hidden bg-marino-950" aria-roledescription="carrusel" aria-label="Destacados" data-carrusel>
-	<div class="relative aspect-[4/5] sm:aspect-[16/10] lg:aspect-auto lg:h-[min(82vh,52rem)]">
-	{%- for s in slides %}
-		<div class="carrusel-slide absolute inset-0" role="group" aria-roledescription="diapositiva" aria-label="{{ loop.index }} de {{ slides.length }}" aria-hidden="{{ 'false' if loop.first else 'true' }}" data-slide>
-			<img src="{{ s.imagen }}" alt="" class="size-full {{ 'object-cover' if not ('contain' in s.posicion) }} {{ s.posicion }}" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
-			{% if s.texto %}
-			<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-transparent sm:bg-gradient-to-r sm:from-black/55 sm:via-black/20"></div>
-			<div class="absolute inset-x-0 bottom-0 p-6 pb-16 sm:inset-y-0 sm:flex sm:items-center sm:p-12 lg:p-20">
-				<p class="max-w-2xl font-light text-white drop-shadow-[0_2px_12px_rgb(0_0_0/0.45)] {{ 'text-lg leading-snug sm:text-2xl lg:text-3xl' if s.chico else 'text-2xl leading-tight sm:text-4xl lg:text-5xl' }}">
-					{%- for linea in s.texto %}<span class="block">{{ linea }}</span>{% endfor -%}
-				</p>
+{# Portada: profesor, investigador y consultor #}
+<section class="relative isolate overflow-hidden bg-marino-950">
+	<img src="/images/2017-11-08-foto-home-1.jpg" alt="Patricio del Sol en la Gran Muralla China" class="absolute inset-0 -z-10 size-full object-cover object-[center_30%]" fetchpriority="high" decoding="async">
+	<div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/70 via-black/20 to-black/5 sm:bg-gradient-to-r sm:from-black/60 sm:via-black/25 sm:to-transparent"></div>
+	<div class="mx-auto flex min-h-[34rem] max-w-6xl flex-col justify-end px-6 pt-24 pb-12 sm:min-h-[36rem] sm:justify-center sm:px-10 sm:py-20 lg:min-h-[min(82vh,52rem)] lg:px-16">
+		<div class="animate-aparecer max-w-2xl text-white">
+			<p class="text-sm font-semibold tracking-[0.18em] text-celeste-100 uppercase drop-shadow">Patricio del Sol G., PhD Stanford University</p>
+			<h1 class="mt-4 text-3xl leading-tight font-light drop-shadow-[0_2px_12px_rgb(0_0_0/0.45)] sm:text-5xl lg:text-6xl">Profesor, Investigador y Consultor en Estrategia y Evaluación de Proyectos</h1>
+			<div class="mt-8 flex flex-wrap gap-3">
+				<a href="/curriculum/" class="btn-primario">Ver Curriculum {{ icono("flecha", "size-4") }}</a>
+				<a href="/en-los-medios/" class="btn-claro">Columnas y artículos</a>
 			</div>
-			{% endif %}
-			{% if s.enlace %}
-			<div class="absolute inset-x-0 bottom-14 flex justify-center sm:bottom-16"><a href="{{ s.enlace.url }}" class="btn-primario" tabindex="-1" data-slide-enlace>{{ s.enlace.texto }} {{ icono("flecha", "size-4") }}</a></div>
-			{% endif %}
 		</div>
-	{%- endfor %}
-	</div>
-	<div class="absolute inset-x-0 bottom-4 flex items-center justify-center gap-3 sm:bottom-6">
-		<button type="button" class="inline-flex size-9 items-center justify-center rounded-full bg-black/25 text-white backdrop-blur transition hover:bg-black/45" aria-label="Anterior" data-prev>{{ icono("flecha-izq", "size-4") }}</button>
-		<div class="flex gap-2">
-		{%- for s in slides %}
-			<button type="button" class="h-2 rounded-full bg-white/60 transition-all duration-300 hover:bg-white aria-[current=true]:w-7 aria-[current=true]:bg-white w-2" aria-label="Ir a la diapositiva {{ loop.index }}" {% if loop.first %}aria-current="true"{% endif %} data-ir="{{ loop.index0 }}"></button>
-		{%- endfor %}
-		</div>
-		<button type="button" class="inline-flex size-9 items-center justify-center rounded-full bg-black/25 text-white backdrop-blur transition hover:bg-black/45" aria-label="Siguiente" data-next>{{ icono("flecha", "size-4") }}</button>
 	</div>
 </section>
 
-{# Presentación #}
-<section class="mx-auto max-w-6xl px-6 py-16 sm:px-10 lg:py-24">
-	<div class="animate-aparecer max-w-4xl">
-		<h1 class="titulo-pagina text-celeste-500 lg:text-5xl">Patricio del Sol G., PhD Stanford University.<br class="hidden sm:inline"> <span class="text-tinta-600">Profesor, Investigador y Consultor en Estrategia.</span></h1>
-		<div class="mt-10 flex flex-wrap gap-3">
-			<a href="/curriculum/" class="btn-primario">Ver Curriculum {{ icono("flecha", "size-4") }}</a>
-			<a href="/en-los-medios/" class="btn-secundario">Columnas y artículos</a>
+{# Formación: Stanford #}
+<section class="relative isolate overflow-hidden bg-marino-950" aria-labelledby="t-formacion">
+	<img src="/images/2017-11-08-foto-home3.jpg" alt="Universidad de Stanford" loading="lazy" decoding="async" class="absolute inset-0 -z-10 size-full object-cover object-[center_60%]">
+	<div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/75 via-black/30 to-black/5 sm:bg-gradient-to-r sm:from-black/65 sm:via-black/30 sm:to-transparent"></div>
+	<div class="mx-auto flex min-h-[30rem] max-w-6xl flex-col justify-end px-6 py-12 sm:min-h-[32rem] sm:justify-center sm:px-10 sm:py-20 lg:min-h-[36rem] lg:px-16">
+		<div class="revelar max-w-xl text-white">
+			<h2 id="t-formacion" class="text-sm font-semibold tracking-[0.18em] text-celeste-100 uppercase drop-shadow">Formación</h2>
+			<ul class="mt-5 space-y-2 text-xl leading-snug font-light drop-shadow-[0_2px_12px_rgb(0_0_0/0.5)] sm:text-2xl lg:text-3xl">
+				<li>Ingeniero Civil PUC</li>
+				<li>M.Sc. in Engineering-Economic Systems</li>
+				<li>M.A. in Economics</li>
+				<li>Ph.D. in Engineering-Economic Systems</li>
+				<li class="pt-2 font-semibold">Stanford University</li>
+			</ul>
+			<a href="/antecedentes-academicos/" class="mt-8 inline-flex items-center gap-2 font-semibold text-white transition hover:gap-3 hover:text-celeste-100">Antecedentes académicos {{ icono("flecha", "size-4") }}</a>
 		</div>
 	</div>
 </section>
