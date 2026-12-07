@@ -13,7 +13,7 @@ permalink: "/talleres-de-estrategia/"
 <ul class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
 {%- for c in clientes %}
 <li class="group flex h-28 items-center justify-center rounded-2xl bg-white px-5 ring-1 ring-slate-200 transition duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:ring-celeste-500/50 sm:h-32">
-<img src="{{ c.archivo }}" alt="{{ c.nombre }}" title="{{ c.nombre }}" loading="lazy" style="height: {{ c.alto }}px" class="w-auto max-w-[85%] object-contain opacity-90 transition duration-300 group-hover:opacity-100 group-hover:scale-105">
+<img src="{{ c.archivo }}?v={{ build }}" alt="{{ c.nombre }}" title="{{ c.nombre }}" loading="lazy" style="height: {{ c.alto }}px" class="w-auto max-w-[85%] object-contain opacity-90 transition duration-300 group-hover:opacity-100 group-hover:scale-105">
 </li>
 {%- endfor %}
 </ul>
