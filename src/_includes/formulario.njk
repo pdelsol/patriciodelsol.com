@@ -1,0 +1,44 @@
+{% from "iconos.njk" import icono %}
+{%- set campos = [
+	{ id: "nombre", label: "Nombre", auto: "given-name", ph: "Tu nombre" },
+	{ id: "apellido", label: "Apellido", auto: "family-name", ph: "Tu apellido" },
+	{ id: "mail", label: "Correo electrónico", auto: "email", ph: "tu@correo.com", tipo: "email", ancho: true },
+	{ id: "empresa", label: "Empresa", auto: "organization", ph: "Dónde trabajas" },
+	{ id: "cargo", label: "Cargo", auto: "organization-title", ph: "Tu cargo" },
+	{ id: "pais", label: "País", auto: "country-name", ph: "Tu país", ancho: true }
+] -%}
+<section id="planillas" class="bg-gris-100" aria-labelledby="titulo-formulario">
+	<div class="mx-auto grid max-w-6xl gap-10 px-6 py-16 sm:px-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16 lg:py-24">
+		<div class="revelar">
+			<p class="eyebrow">Material complementario</p>
+			<h2 id="titulo-formulario" class="mt-3 text-3xl font-light tracking-tight text-tinta-600 sm:text-4xl">Ingresa tus <strong class="font-bold">datos</strong></h2>
+			<p class="mt-4 text-lg leading-relaxed text-tinta-700">Para enviarte planillas de cálculo y figuras del libro Ganar Por Suerte.</p>
+			<ul class="mt-8 space-y-3 text-tinta-700">
+				<li class="flex gap-3"><span class="mt-0.5 inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-celeste-500 text-white">{{ icono("check", "size-3.5") }}</span>Planillas de cálculo de los ejemplos</li>
+				<li class="flex gap-3"><span class="mt-0.5 inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-celeste-500 text-white">{{ icono("check", "size-3.5") }}</span>Figuras del libro</li>
+			</ul>
+		</div>
+
+		<form class="revelar relative rounded-3xl bg-white p-6 shadow-xl ring-1 ring-black/5 sm:p-10" action="/wp-json/contact-form-7/v1/contact-forms/109/feedback" method="post" novalidate data-formulario>
+			<input type="hidden" name="_wpcf7" value="109">
+			<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f109-p238-o1">
+			<div class="grid gap-5 sm:grid-cols-2">
+			{%- for c in campos %}
+				<div class="{% if c.ancho %}sm:col-span-2{% endif %}">
+					<label for="f-{{ c.id }}" class="text-sm font-semibold text-tinta-900">{{ c.label }} <span class="text-celeste-600" aria-hidden="true">*</span></label>
+					<input id="f-{{ c.id }}" name="{{ c.id }}" type="{{ c.tipo or 'text' }}" class="campo" autocomplete="{{ c.auto }}" placeholder="{{ c.ph }}" required aria-describedby="e-{{ c.id }}" {% if c.tipo == 'email' %}inputmode="email" autocapitalize="off" spellcheck="false"{% endif %}>
+					<p id="e-{{ c.id }}" class="mt-1.5 min-h-5 text-sm text-red-600" aria-live="polite"></p>
+				</div>
+			{%- endfor %}
+			</div>
+			<div class="mt-4 flex flex-col-reverse gap-4 sm:flex-row sm:items-center sm:justify-between">
+				<p class="text-sm text-tinta-500">* Todos los campos son obligatorios.</p>
+				<button type="submit" class="btn-primario min-w-40 disabled:cursor-wait disabled:opacity-70" data-enviar>
+					<span data-texto>Enviar</span>
+					<svg class="hidden size-4 animate-spin" data-cargando viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity=".3" stroke-width="3"/><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+				</button>
+			</div>
+			<div class="mt-6 hidden rounded-xl px-4 py-3 text-sm font-medium" role="status" data-respuesta></div>
+		</form>
+	</div>
+</section>

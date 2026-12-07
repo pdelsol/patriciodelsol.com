@@ -1,0 +1,246 @@
+[
+ {
+  "id": "estrategia",
+  "nombre": "Estrategia",
+  "url": "/clases-de-estrategia/",
+  "hero": "/images/2017-11-15-fotos-clases-de-estrategia.jpg",
+  "lecciones": [
+   {
+    "num": 1,
+    "titulo": "Cómo Descifrar el Contexto",
+    "url": "/clases-de-estrategia/",
+    "youtube": "XxpSBwkPMF4"
+   },
+   {
+    "num": 2,
+    "titulo": "Inventando Industrias",
+    "url": "/02-inventando-industrias/",
+    "youtube": "g9iFLYg6OHA"
+   },
+   {
+    "num": 3,
+    "titulo": "Ventaja en Costos",
+    "url": "/03-ventaja-en-costos/",
+    "youtube": "7wJX3TMJAmw"
+   },
+   {
+    "num": 4,
+    "titulo": "Ventaja Competitiva por Diferenciación",
+    "url": "/04-ventaja-competitiva-por-diferenciacion/",
+    "youtube": "PnYu7icmqfw"
+   },
+   {
+    "num": 5,
+    "titulo": "Compromiso",
+    "url": "/05-compromiso/",
+    "youtube": "g-CvECh_Sr8"
+   },
+   {
+    "num": 6,
+    "titulo": "Flexibilidad",
+    "url": "/06-flexibilidad/",
+    "youtube": "B94jdda50Ng"
+   },
+   {
+    "num": 7,
+    "titulo": "Sustentación",
+    "url": "/07-sustentacion/",
+    "youtube": "lkcHrz3PrKU"
+   },
+   {
+    "num": 8,
+    "titulo": "Recursos y Capacidades",
+    "url": "/08-recursos-y-capacidades/",
+    "youtube": "xpfZJAJkZWI"
+   },
+   {
+    "num": 9,
+    "titulo": "Decisiones Complementarias",
+    "url": "/09-decisiones-complementarias/",
+    "youtube": "5u9vvNPaZcw"
+   },
+   {
+    "num": 10,
+    "titulo": "Al Filo del Crecimiento",
+    "url": "/10-al-filo-del-crecimiento/",
+    "youtube": "I98kw2AUBWE"
+   },
+   {
+    "num": 11,
+    "titulo": "Al Filo del Pasado",
+    "url": "/11-al-filo-del-pasado/",
+    "youtube": "5aufQGYcraE"
+   },
+   {
+    "num": 12,
+    "titulo": "Al Filo del Futuro",
+    "url": "/12-al-filo-del-futuro/",
+    "youtube": "2selocb5VAQ"
+   },
+   {
+    "num": 13,
+    "titulo": "Al Filo del Caos Organizacional",
+    "url": "/13-al-filo-del-caos-organizacional/",
+    "youtube": "4KFr57xtLDU"
+   },
+   {
+    "num": 14,
+    "titulo": "Al Filo del Caos Corporativo",
+    "url": "/14-al-filo-del-caos-corporativo/",
+    "youtube": "xkOMrpsawDk"
+   },
+   {
+    "num": 15,
+    "titulo": "Al Filo de Caos y Balanced Scorecard",
+    "url": "/15-al-filo-de-caos-y-balanced-scorecard/",
+    "youtube": "bb0m_fsEqkY"
+   },
+   {
+    "num": 16,
+    "titulo": "El Proceso",
+    "url": "/16-el-proceso/",
+    "youtube": "POO83jCyrm0"
+   }
+  ]
+ },
+ {
+  "id": "evaluacion",
+  "nombre": "Evaluación de Proyectos",
+  "url": "/clases-de-evaluacion-de-proyectos/",
+  "hero": "/images/2017-11-24-fotos-clases-de-evaluacion-de-proyectos2e.jpg",
+  "lecciones": [
+   {
+    "num": 1,
+    "titulo": "Esfuerzo de Análisis",
+    "url": "/clases-de-evaluacion-de-proyectos/",
+    "youtube": "EMT6yjsmT3s"
+   },
+   {
+    "num": 2,
+    "titulo": "Decisiones Estratégicas",
+    "url": "/02-decisiones-estrategicas/",
+    "youtube": "66v0DXYPQzM"
+   },
+   {
+    "num": 3,
+    "titulo": "Primer Borrador",
+    "url": "/03-primer-borrador/",
+    "youtube": "tC_RKtnvaSk"
+   },
+   {
+    "num": 4,
+    "titulo": "Ciclos de Mejora",
+    "url": "/04-ciclos-de-mejora/",
+    "youtube": "MsojeL-LbOQ"
+   },
+   {
+    "num": 5,
+    "titulo": "Impactos que Cuentan",
+    "url": "/05-impactos-que-cuentan/",
+    "youtube": "bwpOSma76s8"
+   },
+   {
+    "num": 6,
+    "titulo": "Flujos Pertinentes",
+    "url": "/06-flujos-pertinentes/",
+    "youtube": "2ciQXXWWIoc"
+   },
+   {
+    "num": 7,
+    "titulo": "Fuentes de Datos",
+    "url": "/07-fuentes-de-datos/",
+    "youtube": "aej1YU_yl_Q"
+   },
+   {
+    "num": 8,
+    "titulo": "Precios de Mercado",
+    "url": "/08-precios-de-mercado/",
+    "youtube": "dnX6_W6wgw0"
+   },
+   {
+    "num": 9,
+    "titulo": "Valorización por Múltiplos",
+    "url": "/09-valorizacion-por-multiplos/",
+    "youtube": "_YL2pOEw3To"
+   },
+   {
+    "num": 10,
+    "titulo": "VAN",
+    "url": "/10-van/",
+    "youtube": "Tvv_PV2QqX4"
+   },
+   {
+    "num": 11,
+    "titulo": "Verificación por Varios Métodos",
+    "url": "/11-verificacion-por-varios-metodos/",
+    "youtube": "0zrC7nuZ7uY"
+   },
+   {
+    "num": 12,
+    "titulo": "Estimación de la Demanda",
+    "url": "/12-estimacion-de-la-demanda/",
+    "youtube": "NWPChiFb5v8"
+   },
+   {
+    "num": 13,
+    "titulo": "Definición Inicial",
+    "url": "/13-definicion-inicial/",
+    "youtube": "RtJwswpQNfI"
+   },
+   {
+    "num": 14,
+    "titulo": "Alternativas Con y Sin Proyecto",
+    "url": "/14-alternativas-con-y-sin-proyecto/",
+    "youtube": "Kl0gEzSnYO8"
+   },
+   {
+    "num": 15,
+    "titulo": "Alternativas Factibles y Óptimas",
+    "url": "/15-alternativas-factibles-y-optimas/",
+    "youtube": "LgJnlZYv-nQ"
+   },
+   {
+    "num": 16,
+    "titulo": "Decisiones Separables",
+    "url": "/16-decisiones-separables/",
+    "youtube": "EdttWvGEVh4"
+   },
+   {
+    "num": 17,
+    "titulo": "Decisiones Ligadas",
+    "url": "/17-decisiones-ligadas/",
+    "youtube": "-drlvZtqyfM"
+   },
+   {
+    "num": 18,
+    "titulo": "Ganar por Suerte",
+    "url": "/18-ganar-por-suerte/",
+    "youtube": "XYcwPEm_X6E"
+   },
+   {
+    "num": 19,
+    "titulo": "Proyectos Flexibles",
+    "url": "/19-proyectos-flexibles/",
+    "youtube": "JJpevSX-8qk"
+   },
+   {
+    "num": 20,
+    "titulo": "Consideraciones Estratégicas",
+    "url": "/20-consideraciones-estrategicas/",
+    "youtube": "uGruEMHd23c"
+   },
+   {
+    "num": 21,
+    "titulo": "Amenazas a la Sustentabilidad",
+    "url": "/21-amenazas-a-la-sustentabilidad/",
+    "youtube": "pJMPlJHGbnw"
+   },
+   {
+    "num": 22,
+    "titulo": "Compromisos Irreversibles",
+    "url": "/22-compromisos-irreversibles/",
+    "youtube": "2jN8DVh25n4"
+   }
+  ]
+ }
+]

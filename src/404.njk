@@ -1,0 +1,17 @@
+---
+layout: base.njk
+permalink: "/404.html"
+titulo: "Página no encontrada"
+eleventyExcludeFromCollections: true
+---
+{% from "iconos.njk" import icono %}
+<section class="mx-auto flex min-h-[70vh] max-w-3xl flex-col justify-center px-6 py-20 sm:px-10">
+	<p class="eyebrow">Error 404</p>
+	<h1 class="titulo-pagina mt-3">No encontramos <strong>esta página</strong></h1>
+	<p class="mt-6 text-lg text-tinta-700">Puede que el enlace haya cambiado. Prueba con alguna de estas secciones:</p>
+	<div class="mt-8 flex flex-wrap gap-3">
+		<a href="/" class="btn-primario">Ir al inicio {{ icono("flecha", "size-4") }}</a>
+		<a href="/en-los-medios/" class="btn-secundario">Columnas</a>
+		<a href="/curriculum/" class="btn-secundario">Curriculum</a>
+	</div>
+</section>

@@ -1,14 +1,82 @@
 ---
-layout: interior.njk
-title: "Columnas, cartas y artículos &#8211; Patricio Del Sol"
-bodyClass: "page-template page-template-page-interiores page-template-page-interiores-php page page-id-486"
-pageId: 486
-current: 488
-noClearfix: true
+layout: base.njk
+titulo: "Columnas, cartas y artículos"
+hero: "/images/2017-12-12-fotos-en-los-medios-final.jpg"
 permalink: "/en-los-medios/"
-heroImage: "/images/2017-12-12-fotos-en-los-medios-final.jpg"
-h1: ""
+descripcion: "Columnas, cartas y artículos de Patricio del Sol publicados en medios de prensa."
 ---
-	<p class="subtitulo-pagina-videos">Revisa las publicaciones:</p>
-{% for c in columnas %}<p id="{{ c.id }}" class="parrafo-pagina-en-los-medios">{{ c.titulo | safe }}{% if c.fecha %}, {{ c.fecha }}{% endif %}<span style="font-family: OpenSans-Bold; font-size: 16px; color: #46a8c4;"> | <a href="{{ c.archivo }}" target="_blank" rel="noopener"> Ver</a></span></p>
-{% endfor %}			<div class="clearfix"></div>
+{% from "iconos.njk" import icono %}
+{%- set anios = columnas | aniosDe -%}
+
+<div class="relative overflow-hidden bg-marino-900">
+	<img src="{{ hero }}" alt="" class="aspect-[16/9] w-full object-cover sm:aspect-[21/9] lg:max-h-[24rem]" fetchpriority="high">
+</div>
+
+<div class="mx-auto max-w-6xl px-6 pt-12 pb-20 sm:px-10 lg:pt-16 lg:pb-24" data-columnas>
+	<header class="animate-aparecer max-w-lectura">
+		<p class="eyebrow mb-3">En los medios</p>
+		<h1 class="titulo-pagina">Columnas, cartas <strong>y artículos</strong></h1>
+		<p class="mt-5 text-lg text-tinta-700">{{ columnas.length }} publicaciones desde {{ anios | last }}.</p>
+	</header>
+
+	{# Buscador y filtro por año: queda fijo arriba al hacer scroll #}
+	<div class="sticky top-16 z-20 -mx-6 mt-10 border-b border-slate-200 bg-white/90 px-6 py-4 backdrop-blur sm:-mx-10 sm:px-10 lg:top-0">
+		<div class="flex flex-col gap-4 lg:flex-row lg:items-center">
+			<label class="relative block lg:w-80 lg:shrink-0">
+				<span class="sr-only">Buscar columnas</span>
+				<span class="pointer-events-none absolute inset-y-0 left-4 flex items-center text-slate-400">{{ icono("buscar") }}</span>
+				<input type="search" placeholder="Buscar por título…" class="campo mt-0 rounded-full pl-11" data-buscar autocomplete="off" enterkeyhint="search">
+			</label>
+			<div class="-mx-6 flex gap-2 overflow-x-auto px-6 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Filtrar por año">
+				<button type="button" class="shrink-0 rounded-full px-4 py-2 text-sm font-semibold ring-1 transition aria-pressed:bg-marino-900 aria-pressed:text-white aria-pressed:ring-marino-900 ring-slate-300 text-tinta-700 hover:ring-celeste-500" aria-pressed="true" data-anio="">Todos</button>
+				{%- for a in anios %}
+				<button type="button" class="shrink-0 rounded-full px-4 py-2 text-sm font-semibold ring-1 transition aria-pressed:bg-marino-900 aria-pressed:text-white aria-pressed:ring-marino-900 ring-slate-300 text-tinta-700 hover:ring-celeste-500" aria-pressed="false" data-anio="{{ a }}">{{ a }}</button>
+				{%- endfor %}
+			</div>
+		</div>
+	</div>
+
+	<p class="mt-6 text-sm text-tinta-500" aria-live="polite" data-conteo></p>
+
+	<ul class="mt-4 grid gap-3 md:grid-cols-2" data-lista>
+	{%- for c in columnas %}
+		{%- set tipo = c.archivo | tipoArchivo %}
+		<li id="{{ c.id }}" data-anio="{{ c.fecha | anio }}" data-texto="{{ c.titulo | striptags | lower }}" class="scroll-mt-40">
+			<a href="{{ c.archivo }}" target="_blank" rel="noopener" {% if tipo == 'imagen' %}data-ver{% endif %}
+			   class="group flex h-full items-start gap-4 rounded-2xl bg-white p-5 ring-1 ring-slate-200 transition duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:ring-celeste-500/60 target:ring-2 target:ring-celeste-500">
+				<span class="mt-0.5 inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-celeste-50 text-celeste-600 transition group-hover:bg-celeste-500 group-hover:text-white">
+					{% if tipo == 'video' %}{{ icono("play", "size-4") }}{% elif tipo == 'link' %}{{ icono("externo", "size-4") }}{% else %}{{ icono("documento", "size-5") }}{% endif %}
+				</span>
+				<span class="min-w-0 flex-1">
+					<span class="block font-semibold leading-snug text-marino-900 [&_br]:hidden" data-titulo>{{ c.titulo | safe }}</span>
+					<span class="mt-1.5 flex items-center gap-2 text-sm text-tinta-500">
+						<span class="capitalize">{{ c.fecha }}</span>
+						{% if tipo != 'imagen' %}<span class="rounded-full bg-gris-100 px-2 py-0.5 text-xs font-semibold uppercase tracking-wide">{{ "Video" if tipo == 'video' else ("PDF" if tipo == 'pdf' else "Enlace") }}</span>{% endif %}
+					</span>
+				</span>
+				<span class="mt-2 shrink-0 text-sm font-semibold text-celeste-600 opacity-80 transition group-hover:translate-x-0.5 group-hover:opacity-100">Ver {{ icono("flecha", "inline size-4") }}</span>
+			</a>
+		</li>
+	{%- endfor %}
+	</ul>
+	<div class="mt-10 hidden rounded-2xl bg-gris-100 px-6 py-10 text-center" data-vacio>
+		<p class="font-semibold text-marino-900">No encontramos columnas con esa búsqueda.</p>
+		<button type="button" class="btn-secundario mt-4" data-limpiar>Ver todas</button>
+	</div>
+</div>
+
+{# Visor de columnas #}
+<dialog class="visor m-auto size-full max-h-none max-w-none bg-transparent p-0 backdrop:bg-transparent" aria-label="Columna" data-visor>
+	<div class="flex size-full flex-col" data-visor-cuerpo>
+		<div class="flex items-center gap-3 px-4 py-3 text-white sm:px-6">
+			<p class="min-w-0 flex-1 truncate text-sm font-semibold sm:text-base" data-visor-titulo></p>
+			<a href="#" target="_blank" rel="noopener" class="inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10" aria-label="Abrir en pestaña nueva" data-visor-abrir>{{ icono("externo") }}</a>
+			<button type="button" class="inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10" aria-label="Cerrar" data-visor-cerrar>{{ icono("cerrar", "size-6") }}</button>
+		</div>
+		<div class="relative flex min-h-0 flex-1 items-start justify-center overflow-auto px-2 pb-4 sm:px-16" data-visor-zona>
+			<img alt="" class="h-auto max-w-full rounded-lg bg-white shadow-2xl sm:max-w-3xl" data-visor-img>
+		</div>
+		<button type="button" class="absolute top-1/2 left-3 hidden size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-white/25 sm:inline-flex" aria-label="Anterior" data-visor-prev>{{ icono("flecha-izq") }}</button>
+		<button type="button" class="absolute top-1/2 right-3 hidden size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-white/25 sm:inline-flex" aria-label="Siguiente" data-visor-next>{{ icono("flecha") }}</button>
+	</div>
+</dialog>

@@ -1,0 +1,28 @@
+{
+ "nombre": "Patricio Del Sol",
+ "subtitulo": "PhD Stanford University",
+ "url": "https://www.patriciodelsol.com",
+ "email": "pdelsolg@gmail.com",
+ "telefono": "+56 9 8209 9156",
+ "empresas": [
+  "DSF Asesorías",
+  "SYF Asesorías"
+ ],
+ "redes": [
+  {
+   "nombre": "LinkedIn",
+   "url": "https://www.linkedin.com/in/patriciodelsolg",
+   "icono": "linkedin"
+  },
+  {
+   "nombre": "X",
+   "url": "https://x.com/PatricioDelSol",
+   "icono": "x"
+  },
+  {
+   "nombre": "Instagram",
+   "url": "https://www.instagram.com/patriciodelsolg",
+   "icono": "instagram"
+  }
+ ]
+}

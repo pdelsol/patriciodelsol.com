@@ -1,0 +1,112 @@
+{% from "iconos.njk" import icono %}
+{%- set seccionActual = seccion or page.url -%}
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>{% if titulo %}{{ titulo | striptags }} · {% endif %}{{ sitio.nombre }} – {{ sitio.subtitulo }}</title>
+	<meta name="description" content="{{ descripcion or 'Patricio del Sol G., PhD Stanford University. Profesor, investigador y consultor en estrategia y evaluación de proyectos.' }}">
+	<link rel="canonical" href="{{ sitio.url }}{{ page.url }}">
+	<meta name="theme-color" content="#003d51">
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="es_CL">
+	<meta property="og:site_name" content="{{ sitio.nombre }}">
+	<meta property="og:title" content="{{ (titulo | striptags) if titulo else sitio.nombre }}">
+	<meta property="og:url" content="{{ sitio.url }}{{ page.url }}">
+	{% if hero %}<meta property="og:image" content="{{ sitio.url }}{{ hero }}">{% endif %}
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="icon" href="/images/2018-06-29-faviconpdelsol.png" sizes="32x32">
+	<link rel="apple-touch-icon" href="/images/2018-06-29-faviconpdelsol.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap">
+	<link rel="stylesheet" href="/assets/app.css?v={{ build }}">
+	<script src="/assets/app.js?v={{ build }}" defer></script>
+</head>
+<body class="min-h-dvh">
+<a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-full focus:bg-white focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-marino-900 focus:shadow-lg">Saltar al contenido</a>
+
+{# Barra superior: teléfonos y tablets #}
+<header class="sticky top-0 z-40 flex h-16 items-center justify-between bg-marino-900/95 px-4 text-white shadow-md backdrop-blur supports-[backdrop-filter]:bg-marino-900/85 sm:px-6 lg:hidden" data-barra>
+	<a href="/" class="flex items-center gap-3 rounded-full" aria-label="Inicio">
+		<img src="/images/2017-11-08-logo.png" alt="" width="388" height="194" class="h-11 w-auto">
+	</a>
+	<button type="button" class="-mr-2 inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10 active:bg-white/20" aria-controls="menu-lateral" aria-expanded="false" data-abrir-menu>
+		<span class="sr-only">Abrir menú</span>{{ icono("menu", "size-6") }}
+	</button>
+</header>
+
+{# Fondo oscuro detrás del menú en móvil #}
+<div class="fixed inset-0 z-40 bg-marino-950/60 opacity-0 backdrop-blur-sm transition-opacity duration-300 lg:hidden" data-velo hidden></div>
+
+{# Menú lateral: fijo en escritorio, deslizable en móvil/tablet #}
+<aside id="menu-lateral" class="fixed inset-y-0 left-0 z-50 flex w-[min(20rem,86vw)] -translate-x-full flex-col bg-marino-900 text-white shadow-2xl transition-transform duration-300 ease-out lg:w-sidebar lg:translate-x-0 lg:shadow-none" aria-label="Menú principal" data-menu>
+	<div class="flex items-center justify-between px-6 pt-6 lg:justify-end lg:px-8 lg:pt-10">
+		<a href="/" class="block rounded-lg transition hover:opacity-90" aria-label="Inicio: {{ sitio.nombre }}">
+			<img src="/images/2017-11-08-logo.png" alt="{{ sitio.nombre }}, {{ sitio.subtitulo }}" width="388" height="194" class="h-auto w-44 lg:w-48">
+		</a>
+		<button type="button" class="-mr-2 inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10 lg:hidden" data-cerrar-menu>
+			<span class="sr-only">Cerrar menú</span>{{ icono("cerrar", "size-6") }}
+		</button>
+	</div>
+	<nav class="mt-6 flex-1 overflow-y-auto overscroll-contain px-3 pb-6 lg:mt-10 lg:px-4" aria-label="Secciones">
+		<ul class="space-y-0.5 lg:text-right">
+		{%- for item in menu %}
+			{%- set activo = seccionActual == item.url %}
+			<li>
+				<a href="{{ item.url }}" {% if activo %}aria-current="page"{% endif %}
+				   class="group relative block rounded-lg px-4 py-2.5 text-[0.95rem] leading-snug tracking-wide transition {% if activo %}bg-white/10 font-semibold text-white{% else %}font-light text-white/85 hover:bg-white/5 hover:text-white{% endif %} {% if item.url == '/curriculum/' %}mt-4 italic{% endif %}">
+					<span class="absolute inset-y-2 left-0 w-1 rounded-full bg-celeste-500 transition-opacity lg:right-0 lg:left-auto {% if activo %}opacity-100{% else %}opacity-0 group-hover:opacity-60{% endif %}"></span>
+					{{ item.label }}
+				</a>
+			</li>
+		{%- endfor %}
+		</ul>
+	</nav>
+	<div class="border-t border-white/10 px-7 py-5 lg:px-8">
+		<ul class="flex gap-2 lg:justify-end">
+		{%- for r in sitio.redes %}
+			<li><a href="{{ r.url }}" target="_blank" rel="noopener" class="inline-flex size-10 items-center justify-center rounded-full text-white/75 transition hover:bg-white/10 hover:text-white" aria-label="{{ r.nombre }}">{{ icono(r.icono, "size-[1.15rem]") }}</a></li>
+		{%- endfor %}
+		</ul>
+	</div>
+</aside>
+
+<div class="lg:pl-sidebar">
+	<main id="contenido" tabindex="-1" class="outline-none">
+{{ content | safe }}
+	</main>
+
+	{# Contacto #}
+	<section class="bg-marino-950 text-white" aria-labelledby="titulo-contacto">
+		<div class="mx-auto max-w-6xl px-6 py-16 sm:px-10 lg:py-20">
+			<div class="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
+				<div>
+					<p class="eyebrow text-celeste-500">Conversemos</p>
+					<h2 id="titulo-contacto" class="mt-3 text-3xl font-light tracking-tight sm:text-4xl">Contacto</h2>
+					<div class="mt-6 flex flex-col gap-3 text-white/85 sm:flex-row sm:gap-8">
+						<a href="mailto:{{ sitio.email }}" class="inline-flex items-center gap-2.5 transition hover:text-celeste-500">{{ icono("correo") }}{{ sitio.email }}</a>
+						<a href="tel:{{ sitio.telefono | replace(' ', '') }}" class="inline-flex items-center gap-2.5 transition hover:text-celeste-500">{{ icono("telefono") }}{{ sitio.telefono }}</a>
+					</div>
+				</div>
+				<ul class="flex gap-3">
+				{%- for r in sitio.redes %}
+					<li><a href="{{ r.url }}" target="_blank" rel="noopener" class="inline-flex size-12 items-center justify-center rounded-full border border-white/25 text-white transition hover:-translate-y-0.5 hover:border-celeste-500 hover:bg-celeste-500" aria-label="{{ r.nombre }}">{{ icono(r.icono) }}</a></li>
+				{%- endfor %}
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<footer class="bg-white">
+		<div class="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-8 text-sm text-marino-900/80 sm:flex-row sm:items-center sm:justify-between sm:px-10">
+			<p>{{ sitio.empresas | join(" · ") }}</p>
+			<p>© {{ "now" | anioActual }} {{ sitio.nombre }}</p>
+		</div>
+	</footer>
+</div>
+
+<button type="button" class="fixed right-4 bottom-4 z-30 inline-flex size-12 translate-y-4 items-center justify-center rounded-full bg-marino-900 text-white opacity-0 shadow-lg transition duration-300 hover:bg-celeste-500 sm:right-6 sm:bottom-6" aria-label="Volver arriba" data-arriba hidden>{{ icono("arriba") }}</button>
+</body>
+</html>

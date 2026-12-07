@@ -3,18 +3,26 @@
 Sitio estático de Patricio del Sol. Reemplaza al antiguo WordPress (DigitalOcean):
 sin base de datos, sin admin, sin PHP. Solo archivos HTML/CSS/JS/imágenes.
 
-## Estructura (Eleventy)
+## Estructura (Eleventy + Tailwind CSS)
 
 | Carpeta | Qué es |
 |---|---|
-| `src/<ruta>/index.html` | **El contenido de cada página.** Arriba, entre `---`, sus datos: título, foto de cabecera, título grande (`h1`). Abajo, el HTML propio de la página. |
-| `src/_includes/base.njk` | Lo común a todas las páginas: `<head>`, menú lateral, contacto (LinkedIn, X, Instagram), pie y scripts. Cambiar algo aquí cambia el sitio entero. |
-| `src/_includes/interior.njk` | Cabecera con foto + título de las páginas interiores. |
-| `src/_includes/hero-home.html` | El slider de la portada. |
-| `src/_data/columnas.json` | **La lista de "Columnas, cartas y artículos".** Una entrada por columna. |
-| `static/` | Archivos que se publican tal cual. `static/images/` (todas las imágenes, `AAAA-MM-DD-nombre.jpg`), `static/archivos/` (PDFs), `static/assets/` (CSS y JS: `tema/`, `revslider/`, `formulario/`, `jquery/`, `sitio.css` con los colores y ajustes propios). |
-| `functions/` + `mailer/` | El formulario de *Ganar por Suerte*: envía un e-mail a pdelsolg@gmail.com. |
+| `src/<ruta>/index.html` | **El texto de cada página.** Arriba, entre `---`, sus datos: `titulo`, `hero` (foto de cabecera), `antetitulo`; en los libros, `libro:` (portada, link a Amazon). |
+| `src/index.njk` | La portada: carrusel (`slides:`), libros, clases y últimas columnas. |
+| `src/clases.njk` | Genera las páginas de cada clase en video a partir de `src/_data/cursos.json`. |
+| `src/en-los-medios/index.njk` | Columnas con buscador, filtro por año y visor. |
+| `src/_data/` | Datos: `columnas.json` (columnas), `cursos.json` (videos de YouTube), `menu.json` (menú), `sitio.json` (correo, teléfono, redes). |
+| `src/_includes/layouts/` | `base.njk` (menú lateral, contacto, pie) y `pagina.njk` (páginas interiores y de libros). |
+| `src/_includes/formulario.njk` | Formulario de *Ganar por Suerte*. |
+| `src/css/app.css` | Estilos: Tailwind CSS. Colores del sitio en `@theme`. |
+| `static/assets/app.js` | Interacciones (menú móvil, carrusel, videos, buscador, visor, formulario). Sin jQuery. |
+| `static/` | Se publica tal cual: `images/` (`AAAA-MM-DD-nombre.jpg`), `archivos/` (PDFs), `_redirects` (links antiguos de WordPress). |
+| `functions/` + `mailer/` | El formulario envía un e-mail a pdelsolg@gmail.com. |
 | `_site/` | El sitio generado (no se guarda en git; lo crea Cloudflare en cada publicación). |
+
+### Agregar una clase en video
+
+Agregar `{ "num": 17, "titulo": "…", "url": "/17-…/", "youtube": "ID_DEL_VIDEO" }` al curso en `src/_data/cursos.json`.
 
 ### Agregar una columna nueva
 
