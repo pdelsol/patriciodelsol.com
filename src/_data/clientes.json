@@ -2,12 +2,12 @@
  {
   "nombre": "Anglo American",
   "archivo": "/images/clientes/logo-anglo-american.png",
-  "alto": 38
+  "alto": 34
  },
  {
   "nombre": "Aguas Patagonia",
   "archivo": "/images/clientes/logo-aguas-patagonia.png",
-  "alto": 36
+  "alto": 37
  },
  {
   "nombre": "Axis Desarrollos Constructivos",
@@ -27,7 +27,7 @@
  {
   "nombre": "Canal 13",
   "archivo": "/images/clientes/logo-canal-13.png",
-  "alto": 58
+  "alto": 71
  },
  {
   "nombre": "Cámara Chilena de la Construcción",
@@ -47,22 +47,22 @@
  {
   "nombre": "CMPC",
   "archivo": "/images/clientes/logo-cmpc.png",
-  "alto": 72
+  "alto": 45
  },
  {
   "nombre": "Cocha",
   "archivo": "/images/clientes/logo-cocha.png",
-  "alto": 40
+  "alto": 33
  },
  {
   "nombre": "Codelco",
   "archivo": "/images/clientes/logo-codelco.png",
-  "alto": 56
+  "alto": 32
  },
  {
   "nombre": "Salcobrand",
   "archivo": "/images/clientes/logo-salcobrand.png",
-  "alto": 71
+  "alto": 70
  },
  {
   "nombre": "DIN",
@@ -87,7 +87,7 @@
  {
   "nombre": "Fundación Arturo López Pérez",
   "archivo": "/images/clientes/logo-fundacion-arturo-lopez-perez.png",
-  "alto": 51
+  "alto": 47
  },
  {
   "nombre": "Ferronor",
@@ -117,7 +117,7 @@
  {
   "nombre": "Icafal",
   "archivo": "/images/clientes/logo-icafal.png",
-  "alto": 45
+  "alto": 44
  },
  {
   "nombre": "Küpfer",
@@ -142,7 +142,7 @@
  {
   "nombre": "Redbanc",
   "archivo": "/images/clientes/logo-redbanc.png",
-  "alto": 32
+  "alto": 41
  },
  {
   "nombre": "Sipetrol",
@@ -157,7 +157,7 @@
  {
   "nombre": "Trendy",
   "archivo": "/images/clientes/logo-trendy.png",
-  "alto": 55
+  "alto": 45
  },
  {
   "nombre": "Viu Manent",
