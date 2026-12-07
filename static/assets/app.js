@@ -163,12 +163,36 @@
       img.alt = $("[data-titulo]", li).textContent.trim();
       titulo.textContent = img.alt;
       abrirEn.href = a.href;
+      setZoom(false);
       $("[data-visor-zona]", visor).scrollTop = 0;
       $("[data-visor-prev]", visor).disabled = actual <= 0;
       $("[data-visor-next]", visor).disabled = actual >= lista.length - 1;
       if (!visor.open) { visor.showModal(); document.body.classList.add("menu-abierto"); }
       history.replaceState(null, "", location.pathname + location.search + "#" + li.id);
     };
+    // Ampliar al doble para leer la letra chica
+    const zoomBtn = $("[data-visor-zoom]", visor);
+    const zona = $("[data-visor-zona]", visor);
+    const setZoom = (on) => {
+      zoomBtn.setAttribute("aria-pressed", String(on));
+      zoomBtn.setAttribute("aria-label", on ? "Reducir" : "Ampliar");
+      img.style.width = on ? "200%" : "";
+      img.style.maxWidth = on ? "none" : "";
+      img.classList.toggle("cursor-zoom-in", !on);
+      img.classList.toggle("cursor-zoom-out", on);
+      zona.classList.toggle("justify-center", !on);
+    };
+    zoomBtn.addEventListener("click", () => setZoom(zoomBtn.getAttribute("aria-pressed") !== "true"));
+    img.addEventListener("click", (e) => {
+      const on = zoomBtn.getAttribute("aria-pressed") !== "true";
+      const r = img.getBoundingClientRect();
+      const fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+      setZoom(on);
+      if (on) { // centrar donde se tocó
+        zona.scrollLeft = fx * img.offsetWidth - zona.clientWidth / 2;
+        zona.scrollTop = fy * img.offsetHeight - zona.clientHeight / 2;
+      }
+    });
     const mover = (d) => { const l = visibles(); const n = l[actual + d]; if (n) mostrar(n); };
     col.addEventListener("click", (e) => {
       const a = e.target.closest("[data-ver]");
@@ -193,7 +217,7 @@
     visor.addEventListener("touchstart", (e) => (vx = e.touches[0].clientX), { passive: true });
     visor.addEventListener("touchend", (e) => {
       const d = e.changedTouches[0].clientX - vx;
-      if (Math.abs(d) > 60) mover(d < 0 ? 1 : -1);
+      if (Math.abs(d) > 60 && zoomBtn.getAttribute("aria-pressed") !== "true") mover(d < 0 ? 1 : -1);
       vx = null;
     });
     // Llegar con #id abre la columna

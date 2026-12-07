@@ -70,11 +70,12 @@ descripcion: "Columnas, cartas y artículos de Patricio del Sol publicados en me
 	<div class="flex size-full flex-col" data-visor-cuerpo>
 		<div class="flex items-center gap-3 px-4 py-3 text-white sm:px-6">
 			<p class="min-w-0 flex-1 truncate text-sm font-semibold sm:text-base" data-visor-titulo></p>
+			<button type="button" class="inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10 aria-pressed:bg-white/20" aria-label="Ampliar" aria-pressed="false" data-visor-zoom>{{ icono("buscar") }}</button>
 			<a href="#" target="_blank" rel="noopener" class="inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10" aria-label="Abrir en pestaña nueva" data-visor-abrir>{{ icono("externo") }}</a>
 			<button type="button" class="inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10" aria-label="Cerrar" data-visor-cerrar>{{ icono("cerrar", "size-6") }}</button>
 		</div>
-		<div class="relative flex min-h-0 flex-1 items-start justify-center overflow-auto px-2 pb-4 sm:px-16" data-visor-zona>
-			<img alt="" class="h-auto max-w-full rounded-lg bg-white shadow-2xl sm:max-w-3xl" data-visor-img>
+		<div class="relative flex min-h-0 flex-1 items-start justify-center overflow-auto px-0 pb-4 sm:px-16" data-visor-zona>
+			<img alt="" class="h-auto w-full max-w-6xl shrink-0 cursor-zoom-in bg-white shadow-2xl sm:rounded-lg" data-visor-img>
 		</div>
 		<button type="button" class="absolute top-1/2 left-3 hidden size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-white/25 sm:inline-flex" aria-label="Anterior" data-visor-prev>{{ icono("flecha-izq") }}</button>
 		<button type="button" class="absolute top-1/2 right-3 hidden size-12 -translate-y-1/2 items-center justify-center rounded-full bg-white/10 text-white transition hover:bg-white/25 sm:inline-flex" aria-label="Siguiente" data-visor-next>{{ icono("flecha") }}</button>
