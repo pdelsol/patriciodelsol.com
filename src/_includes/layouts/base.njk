@@ -56,8 +56,8 @@
 			{%- set activo = seccionActual == item.url %}
 			<li>
 				<a href="{{ item.url }}" {% if activo %}aria-current="page"{% endif %}
-				   class="group relative block rounded-lg px-3 py-2 text-[0.95rem] leading-snug bajo:py-1.5 bajo:text-[0.9rem] tracking-wide transition {% if activo %}bg-white/10 font-semibold text-white{% else %}font-light text-white/85 hover:bg-white/5 hover:text-white{% endif %} {% if item.url == '/curriculum/' %}mt-3 italic bajo:mt-1{% endif %}">
-					<span class="absolute inset-y-2 left-0 w-1 rounded-full bg-celeste-500 transition-opacity lg:right-0 lg:left-auto {% if activo %}opacity-100{% else %}opacity-0 group-hover:opacity-60{% endif %}"></span>
+				   class="group relative block px-3 py-2 text-[0.95rem] leading-snug bajo:py-1.5 bajo:text-[0.9rem] tracking-wide transition {% if activo %}bg-white/10 font-semibold text-white{% else %}font-light text-white/85 hover:bg-white/5 hover:text-white{% endif %} {% if item.url == '/curriculum/' %}mt-3 italic bajo:mt-1{% endif %}">
+					<span class="absolute inset-y-2 left-0 w-1 bg-celeste-500 transition-opacity lg:right-0 lg:left-auto {% if activo %}opacity-100{% else %}opacity-0 group-hover:opacity-60{% endif %}"></span>
 					{{ item.label }}
 				</a>
 			</li>
