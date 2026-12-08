@@ -24,12 +24,12 @@
   "titulo": "Libros",
   "items": [
    { "url": "/efecto-red/", "label": "Efecto Red" },
-   { "url": "/ganar-sin-competir-legitimamente/", "label": "Ganar Sin Competir (Legítimamente)" },
+   { "url": "/ganar-sin-competir-legitimamente/", "label": "Ganar Sin Competir" },
    { "url": "/ganar-por-suerte/", "label": "Ganar Por Suerte" }
   ]
  },
  {
-  "titulo": "Clases",
+  "titulo": "Clases en video",
   "items": [
    { "url": "/clases-de-estrategia/", "label": "Estrategia" },
    { "url": "/clases-de-evaluacion-de-proyectos/", "label": "Evaluación de Proyectos" }
