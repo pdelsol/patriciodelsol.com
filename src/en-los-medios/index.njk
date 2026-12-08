@@ -1,9 +1,9 @@
 ---
 layout: base.njk
-titulo: "Columnas, cartas y artículos"
+titulo: "Columnas y cartas"
 hero: "/images/2017-12-12-fotos-en-los-medios-final.jpg"
 permalink: "/en-los-medios/"
-descripcion: "Columnas, cartas y artículos de Patricio del Sol publicados en medios de prensa."
+descripcion: "Columnas y cartas de Patricio del Sol publicados en medios de prensa."
 ---
 {% from "iconos.njk" import icono %}
 {%- set anios = columnas | aniosDe -%}
@@ -15,7 +15,7 @@ descripcion: "Columnas, cartas y artículos de Patricio del Sol publicados en me
 <div class="mx-auto max-w-6xl px-6 pt-12 pb-20 sm:px-10 lg:pt-16 lg:pb-24" data-columnas>
 	<header class="animate-aparecer max-w-lectura">
 		<p class="eyebrow mb-3">En los medios</p>
-		<h1 class="titulo-pagina">Columnas, cartas <strong>y artículos</strong></h1>
+		<h1 class="titulo-pagina">Columnas <strong>y cartas</strong></h1>
 		<p class="mt-5 text-lg text-tinta-700">{{ columnas.length }} publicaciones desde {{ anios | last }}.</p>
 	</header>
 
