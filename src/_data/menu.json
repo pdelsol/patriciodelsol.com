@@ -1,46 +1,38 @@
 [
  {
-  "url": "/en-los-medios/",
-  "label": "Columnas, cartas y artículos"
+  "titulo": "Actualidad",
+  "items": [
+   { "url": "/en-los-medios/", "label": "Columnas, cartas y artículos" }
+  ]
  },
  {
-  "url": "/antecedentes-academicos/",
-  "label": "Antecedentes Académicos"
+  "titulo": "Trayectoria",
+  "items": [
+   { "url": "/antecedentes-academicos/", "label": "Antecedentes Académicos" },
+   { "url": "/experiencia-empresarial/", "label": "Experiencia Empresarial" },
+   { "url": "/director-y-consultor/", "label": "Director y Consultor" },
+   { "url": "/curriculum/", "label": "Curriculum" }
+  ]
  },
  {
-  "url": "/experiencia-empresarial/",
-  "label": "Experiencia Empresarial"
+  "titulo": "Servicios",
+  "items": [
+   { "url": "/talleres-de-estrategia/", "label": "Consultoría en Estrategia" }
+  ]
  },
  {
-  "url": "/director-y-consultor/",
-  "label": "Director y Consultor"
+  "titulo": "Libros",
+  "items": [
+   { "url": "/efecto-red/", "label": "Efecto Red" },
+   { "url": "/ganar-sin-competir-legitimamente/", "label": "Ganar Sin Competir (Legítimamente)" },
+   { "url": "/ganar-por-suerte/", "label": "Ganar Por Suerte" }
+  ]
  },
  {
-  "url": "/talleres-de-estrategia/",
-  "label": "Consultoría en Estrategia"
- },
- {
-  "url": "/efecto-red/",
-  "label": "Libro Efecto Red"
- },
- {
-  "url": "/ganar-sin-competir-legitimamente/",
-  "label": "Libro Ganar Sin Competir (Legítimamente)"
- },
- {
-  "url": "/ganar-por-suerte/",
-  "label": "Libro Ganar Por Suerte"
- },
- {
-  "url": "/clases-de-estrategia/",
-  "label": "Clases de Estrategia (Videos)"
- },
- {
-  "url": "/clases-de-evaluacion-de-proyectos/",
-  "label": "Clases de Evaluación de Proyectos (Videos)"
- },
- {
-  "url": "/curriculum/",
-  "label": "Curriculum"
+  "titulo": "Clases",
+  "items": [
+   { "url": "/clases-de-estrategia/", "label": "Estrategia" },
+   { "url": "/clases-de-evaluacion-de-proyectos/", "label": "Evaluación de Proyectos" }
+  ]
  }
 ]

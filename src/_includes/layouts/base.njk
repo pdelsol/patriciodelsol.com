@@ -51,18 +51,24 @@
 		</button>
 	</div>
 	<nav class="menu-scroll flex-1 overflow-y-auto overscroll-contain px-2 py-4 lg:px-2.5 lg:py-5 bajo:lg:py-3" aria-label="Secciones">
-		<ul class="space-y-0.5 lg:text-right">
-		{%- for item in menu %}
-			{%- set activo = seccionActual == item.url %}
-			<li>
-				<a href="{{ item.url }}" {% if activo %}aria-current="page"{% endif %}
-				   class="group relative block px-3 py-2 text-[0.95rem] leading-snug bajo:py-1.5 bajo:text-[0.9rem] tracking-wide transition {% if activo %}bg-celeste-500 font-semibold text-marino-950{% else %}font-light text-white/85 hover:bg-white/5 hover:text-white{% endif %} {% if item.url == '/curriculum/' %}mt-3 italic bajo:mt-1{% endif %}">
-					
-					{{ item.label }}
-				</a>
-			</li>
+		<div class="lg:text-right">
+		{%- for grupo in menu %}
+			<div class="{% if not loop.first %}mt-5 bajo:mt-3{% endif %}">
+				<p id="grupo-{{ loop.index }}" class="mx-3 mb-1 border-b border-white/15 pb-1.5 text-[0.68rem] font-bold tracking-[0.18em] text-celeste-500 uppercase">{{ grupo.titulo }}</p>
+				<ul class="space-y-0.5" aria-labelledby="grupo-{{ loop.index }}">
+				{%- for item in grupo.items %}
+					{%- set activo = seccionActual == item.url %}
+					<li>
+						<a href="{{ item.url }}" {% if activo %}aria-current="page"{% endif %}
+						   class="block px-3 py-1.5 text-[0.9rem] leading-snug tracking-wide transition bajo:py-1 {% if activo %}bg-celeste-500 font-semibold text-marino-950{% else %}font-light text-white/85 hover:bg-white/5 hover:text-white{% endif %}">
+							{{ item.label }}
+						</a>
+					</li>
+				{%- endfor %}
+				</ul>
+			</div>
 		{%- endfor %}
-		</ul>
+		</div>
 	</nav>
 	<div class="border-t border-white/10 px-3.5 py-2.5 lg:px-3.5">
 		<ul class="flex gap-2 lg:justify-end">
