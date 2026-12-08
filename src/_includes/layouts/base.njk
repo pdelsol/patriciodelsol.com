@@ -60,7 +60,7 @@
 					{%- set activo = seccionActual == item.url %}
 					<li>
 						<a href="{{ item.url }}" {% if activo %}aria-current="page"{% endif %}
-						   class="block px-3 py-2 text-[0.97rem] leading-snug tracking-wide transition bajo:py-1.5 bajo:text-[0.93rem] {% if activo %}bg-marino-950 font-bold text-white shadow-[inset_4px_0_0_#8fd0e3,inset_0_0_0_1px_rgb(143_208_227/0.25)] lg:shadow-[inset_-4px_0_0_#8fd0e3,inset_0_0_0_1px_rgb(143_208_227/0.25)]{% else %}font-normal text-white/90 hover:bg-white/5 hover:text-white{% endif %}">
+						   class="block px-3 py-2 text-[0.97rem] leading-snug tracking-wide transition bajo:py-1.5 bajo:text-[0.93rem] {% if activo %}bg-celeste-200 font-bold text-marino-950{% else %}font-normal text-white/90 hover:bg-white/5 hover:text-white{% endif %}">
 							{{ item.label }}
 						</a>
 					</li>
