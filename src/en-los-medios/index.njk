@@ -9,7 +9,7 @@ descripcion: "Columnas y cartas de Patricio del Sol publicados en medios de pren
 {%- set anios = columnas | aniosDe -%}
 
 <div class="relative overflow-hidden bg-marino-900">
-	<img src="{{ hero }}" alt="" class="aspect-[16/9] w-full object-cover sm:aspect-[21/9] lg:max-h-[24rem]" fetchpriority="high">
+	<img src="{{ hero | webp(1200) }}" srcset="{{ hero | srcset }}" sizes="(min-width: 1024px) calc(100vw - 16rem), 100vw" width="{{ hero | anchoImg }}" height="{{ hero | altoImg }}" alt="" class="aspect-[16/9] w-full object-cover sm:aspect-[21/9] lg:max-h-[24rem]" fetchpriority="high">
 </div>
 
 <div class="mx-auto max-w-6xl px-6 pt-12 pb-20 sm:px-10 lg:pt-16 lg:pb-24" data-columnas>
@@ -42,7 +42,7 @@ descripcion: "Columnas y cartas de Patricio del Sol publicados en medios de pren
 	{%- for c in columnas %}
 		{%- set tipo = c.archivo | tipoArchivo %}
 		<li id="{{ c.id }}" data-anio="{{ c.fecha | anio }}" data-texto="{{ c.titulo | striptags | lower }}" class="scroll-mt-40">
-			<a href="{{ c.archivo }}" target="_blank" rel="noopener" {% if tipo == 'imagen' %}data-ver{% endif %}
+			<a href="{{ (c.archivo | webp) if tipo == 'imagen' else c.archivo }}" target="_blank" rel="noopener" {% if tipo == 'imagen' %}data-ver{% endif %}
 			   class="group flex h-full items-start gap-4 rounded-2xl bg-white p-5 ring-1 ring-slate-200 transition duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:ring-celeste-500/60 target:ring-2 target:ring-celeste-500">
 				<span class="mt-0.5 inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-celeste-50 text-celeste-600 transition group-hover:bg-celeste-500 group-hover:text-white">
 					{% if tipo == 'video' %}{{ icono("play", "size-4") }}{% elif tipo == 'link' %}{{ icono("externo", "size-4") }}{% else %}{{ icono("documento", "size-5") }}{% endif %}

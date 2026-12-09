@@ -1,4 +1,8 @@
 import cursos from "./src/_data/cursos.json" with { type: "json" };
+import imagenes from "./src/_data/imagenes.json" with { type: "json" };
+
+// Datos de una imagen optimizada (ver scripts/optimizar_imagenes.py)
+const datosImagen = (src) => imagenes[String(src || "").split("?")[0]];
 
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ static: "." });
@@ -14,6 +18,20 @@ export default function (eleventyConfig) {
       }))
     )
   );
+
+  // Imágenes WebP: el ancho más chico que cubra "ancho" (o el original)
+  eleventyConfig.addFilter("webp", (src, ancho) => {
+    const d = datosImagen(src);
+    if (!d) return src;
+    const a = (ancho && d.anchos.find((x) => x >= ancho)) || d.anchos.at(-1);
+    return `${d.base}-${a}.webp`;
+  });
+  eleventyConfig.addFilter("srcset", (src) => {
+    const d = datosImagen(src);
+    return d ? d.anchos.map((a) => `${d.base}-${a}.webp ${a}w`).join(", ") : "";
+  });
+  eleventyConfig.addFilter("anchoImg", (src) => datosImagen(src)?.w || "");
+  eleventyConfig.addFilter("altoImg", (src) => datosImagen(src)?.h || "");
 
   eleventyConfig.addGlobalData("build", () => Date.now().toString(36));
   eleventyConfig.addFilter("anioActual", () => new Date().getFullYear());

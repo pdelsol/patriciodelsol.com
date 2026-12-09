@@ -11,7 +11,7 @@ libros:
 
 {# Portada: profesor, investigador y consultor #}
 <section class="relative isolate overflow-hidden bg-marino-950">
-	<img src="/images/2017-11-08-foto-home-1.jpg" alt="Patricio del Sol en la Gran Muralla China" class="absolute inset-0 -z-10 size-full object-cover object-[center_30%]" fetchpriority="high" decoding="async">
+	<img src="{{ '/images/2017-11-08-foto-home-1.jpg' | webp(1200) }}" srcset="{{ '/images/2017-11-08-foto-home-1.jpg' | srcset }}" sizes="(min-width: 1024px) calc(100vw - 16rem), 100vw" alt="Patricio del Sol en la Gran Muralla China" class="absolute inset-0 -z-10 size-full object-cover object-[center_30%]" fetchpriority="high" decoding="async">
 	<div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/45 to-black/10 sm:bg-gradient-to-r sm:from-black/75 sm:via-black/45 sm:to-black/5"></div>
 	<div class="mx-auto flex min-h-[34rem] max-w-6xl flex-col justify-end px-6 pt-24 pb-12 sm:min-h-[36rem] sm:justify-center sm:px-10 sm:py-20 lg:min-h-[min(82vh,52rem)] lg:px-16">
 		<div class="animate-aparecer max-w-2xl text-white">
@@ -27,7 +27,7 @@ libros:
 
 {# Formación: Stanford #}
 <section class="relative isolate overflow-hidden bg-marino-950" aria-labelledby="t-formacion">
-	<img src="/images/2017-11-08-foto-home3.jpg" alt="Universidad de Stanford" loading="lazy" decoding="async" class="absolute inset-0 -z-10 size-full object-cover object-[center_60%]">
+	<img src="{{ '/images/2017-11-08-foto-home3.jpg' | webp(1200) }}" srcset="{{ '/images/2017-11-08-foto-home3.jpg' | srcset }}" sizes="(min-width: 1024px) calc(100vw - 16rem), 100vw" alt="Universidad de Stanford" loading="lazy" decoding="async" class="absolute inset-0 -z-10 size-full object-cover object-[center_60%]">
 	<div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/50 to-black/10 sm:bg-gradient-to-r sm:from-black/75 sm:via-black/45 sm:to-black/5"></div>
 	<div class="mx-auto flex min-h-[30rem] max-w-6xl flex-col justify-end px-6 py-12 sm:min-h-[32rem] sm:justify-center sm:px-10 sm:py-20 lg:min-h-[36rem] lg:px-16">
 		<div class="revelar max-w-xl text-white">
@@ -57,7 +57,7 @@ libros:
 		{%- for b in libros %}
 			<li class="revelar" style="transition-delay: {{ loop.index0 * 90 }}ms">
 				<a href="{{ b.url }}" class="group flex items-center gap-5 sm:block">
-					<span class="block w-28 shrink-0 sm:w-auto"><img src="{{ b.portada }}" alt="Portada de {{ b.titulo }}" loading="lazy" class="aspect-[2/3] w-full rounded-lg object-cover shadow-lg ring-1 ring-black/5 transition duration-500 group-hover:-translate-y-1.5 group-hover:shadow-2xl"></span>
+					<span class="block w-28 shrink-0 sm:w-auto"><img src="{{ b.portada | webp(400) }}" srcset="{{ b.portada | srcset }}" sizes="(min-width: 1024px) 16rem, (min-width: 640px) 30vw, 7rem" width="{{ b.portada | anchoImg }}" height="{{ b.portada | altoImg }}" alt="Portada de {{ b.titulo }}" loading="lazy" decoding="async" class="aspect-[2/3] w-full rounded-lg object-cover shadow-lg ring-1 ring-black/5 transition duration-500 group-hover:-translate-y-1.5 group-hover:shadow-2xl"></span>
 					<span class="block sm:mt-5">
 						<span class="block text-lg font-semibold leading-snug text-marino-900 transition group-hover:text-celeste-600">{{ b.titulo }}</span>
 						<span class="mt-1 block text-sm text-tinta-500">{{ b.nota }}</span>

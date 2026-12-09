@@ -18,9 +18,11 @@
 	<meta name="twitter:card" content="summary_large_image">
 	<link rel="icon" href="/images/2018-06-29-faviconpdelsol.png" sizes="32x32">
 	<link rel="apple-touch-icon" href="/images/2018-06-29-faviconpdelsol.png">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap">
+	<link rel="preload" href="/fonts/open-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+	{%- set imgPrincipal = precarga or hero %}
+	{%- if imgPrincipal and (imgPrincipal | srcset) %}
+	<link rel="preload" as="image" imagesrcset="{{ imgPrincipal | srcset }}" imagesizes="(min-width: 1024px) calc(100vw - 16rem), 100vw" fetchpriority="high">
+	{%- endif %}
 	<link rel="stylesheet" href="/assets/app.css?v={{ build }}">
 	<script src="/assets/app.js?v={{ build }}" defer></script>
 </head>
@@ -30,7 +32,7 @@
 {# Barra superior: teléfonos y tablets #}
 <header class="sticky top-0 z-40 flex h-16 items-center justify-between bg-marino-900/95 px-4 text-white shadow-md backdrop-blur supports-[backdrop-filter]:bg-marino-900/85 sm:px-6 lg:hidden" data-barra>
 	<a href="/" class="flex items-center gap-3 rounded-full" aria-label="Inicio">
-		<img src="/images/2017-11-08-logo.png" alt="" width="388" height="194" class="h-11 w-auto">
+		<img src="{{ '/images/2017-11-08-logo.png' | webp }}" alt="" width="388" height="194" class="h-11 w-auto">
 	</a>
 	<button type="button" class="-mr-2 inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10 active:bg-white/20" aria-controls="menu-lateral" aria-expanded="false" data-abrir-menu>
 		<span class="sr-only">Abrir menú</span>{{ icono("menu", "size-6") }}
@@ -44,7 +46,7 @@
 <aside id="menu-lateral" class="fixed inset-y-0 left-0 z-50 flex w-[min(20rem,86vw)] -translate-x-full flex-col bg-marino-900 text-white shadow-2xl transition-transform duration-300 ease-out lg:w-sidebar lg:translate-x-0 lg:shadow-none" aria-label="Menú principal" data-menu>
 	<div class="flex items-center justify-between border-b border-white/10 px-5 py-4 lg:justify-end lg:px-5 lg:py-5 bajo:lg:py-3">
 		<a href="/" class="block rounded-lg transition hover:opacity-90" aria-label="Inicio: {{ sitio.nombre }}">
-			<img src="/images/2017-11-08-logo.png" alt="{{ sitio.nombre }}, {{ sitio.subtitulo }}" width="388" height="194" class="h-auto w-44 lg:w-48">
+			<img src="{{ '/images/2017-11-08-logo.png' | webp }}" alt="{{ sitio.nombre }}, {{ sitio.subtitulo }}" width="388" height="194" class="h-auto w-44 lg:w-48">
 		</a>
 		<button type="button" class="-mr-2 inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10 lg:hidden" data-cerrar-menu>
 			<span class="sr-only">Cerrar menú</span>{{ icono("cerrar", "size-6") }}

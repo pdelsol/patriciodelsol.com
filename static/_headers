@@ -1,8 +1,28 @@
+# Seguridad básica para todo el sitio
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+
+# Páginas: siempre revalidar para que los cambios se vean al tiro
 /*.html
-  Cache-Control: public, max-age=0, must-revalidate
-/*.css
-  Cache-Control: public, max-age=0, must-revalidate
-/*.js
   Cache-Control: public, max-age=0, must-revalidate
 /
   Cache-Control: public, max-age=0, must-revalidate
+
+# CSS y JS llevan ?v=<build> en la URL: se pueden guardar un año
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Tipografía: no cambia nunca
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+# Imágenes optimizadas: un mes, y se revalidan en segundo plano
+/images/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/archivos/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
