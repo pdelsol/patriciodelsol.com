@@ -53,8 +53,8 @@
 	<nav class="menu-scroll flex-1 overflow-y-auto overscroll-contain px-2 py-4 lg:px-2.5 lg:py-5 bajo:lg:py-3" aria-label="Secciones">
 		<div class="lg:text-right">
 		{%- for grupo in menu %}
-			<div class="{% if not loop.first %}mt-5 bajo:mt-3{% endif %}">
-				<p id="grupo-{{ loop.index }}" class="mx-3 mb-1.5 border-b border-white/20 pb-2 text-[0.72rem] font-bold tracking-[0.18em] text-celeste-300 uppercase bajo:pb-1.5">{{ grupo.titulo }}</p>
+			<div class="{% if not loop.first %}mt-4 bajo:mt-3{% endif %}">
+				<p id="grupo-{{ loop.index }}" class="mx-3 mb-1 pb-0.5 text-[0.72rem] font-bold tracking-[0.18em] text-celeste-300 uppercase before:mb-1.5 before:block before:h-[3px] before:w-7 before:bg-celeste-500 before:content-[''] lg:before:ml-auto bajo:before:mb-1.5">{{ grupo.titulo }}</p>
 				<ul class="space-y-0.5" aria-labelledby="grupo-{{ loop.index }}">
 				{%- for item in grupo.items %}
 					{%- set activo = seccionActual == item.url %}
