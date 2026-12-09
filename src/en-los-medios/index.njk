@@ -42,7 +42,7 @@ descripcion: "Columnas y cartas de Patricio del Sol publicados en medios de pren
 	{%- for c in columnas %}
 		{%- set tipo = c.archivo | tipoArchivo %}
 		<li id="{{ c.id }}" data-anio="{{ c.fecha | anio }}" data-texto="{{ c.titulo | striptags | lower }}" class="scroll-mt-40">
-			<a href="{{ (c.archivo | webp) if tipo == 'imagen' else c.archivo }}" target="_blank" rel="noopener" {% if tipo == 'imagen' %}data-ver{% endif %}
+			<a {% if tipo == 'imagen' and c.slug %}href="/en-los-medios/{{ c.slug }}/" data-ver data-img="{{ c.archivo | webp }}"{% else %}href="{{ c.archivo }}" target="_blank" rel="noopener"{% endif %}
 			   class="group flex h-full items-start gap-4 rounded-2xl bg-white p-5 ring-1 ring-slate-200 transition duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:ring-celeste-500/60 target:ring-2 target:ring-celeste-500">
 				<span class="mt-0.5 inline-flex size-10 shrink-0 items-center justify-center rounded-xl bg-celeste-50 text-celeste-600 transition group-hover:bg-celeste-500 group-hover:text-white">
 					{% if tipo == 'video' %}{{ icono("play", "size-4") }}{% elif tipo == 'link' %}{{ icono("externo", "size-4") }}{% else %}{{ icono("documento", "size-5") }}{% endif %}
@@ -54,7 +54,7 @@ descripcion: "Columnas y cartas de Patricio del Sol publicados en medios de pren
 						{% if tipo != 'imagen' %}<span class="rounded-full bg-gris-100 px-2 py-0.5 text-xs font-semibold uppercase tracking-wide">{{ "Video" if tipo == 'video' else ("PDF" if tipo == 'pdf' else "Enlace") }}</span>{% endif %}
 					</span>
 				</span>
-				<span class="mt-2 shrink-0 text-sm font-semibold text-celeste-600 opacity-80 transition group-hover:translate-x-0.5 group-hover:opacity-100">Ver {{ icono("flecha", "inline size-4") }}</span>
+				<span class="mt-2 shrink-0 text-sm font-semibold text-celeste-600 transition group-hover:translate-x-0.5">Ver {{ icono("flecha", "inline size-4") }}</span>
 			</a>
 		</li>
 	{%- endfor %}
@@ -70,7 +70,7 @@ descripcion: "Columnas y cartas de Patricio del Sol publicados en medios de pren
 	<div class="flex size-full flex-col" data-visor-cuerpo>
 		<div class="flex items-center gap-3 px-4 py-3 text-white sm:px-6">
 			<p class="min-w-0 flex-1 truncate text-sm font-semibold sm:text-base" data-visor-titulo></p>
-			<a href="#" target="_blank" rel="noopener" class="inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10" aria-label="Abrir en pestaña nueva" data-visor-abrir>{{ icono("externo") }}</a>
+			<a href="#" class="inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10" aria-label="Abrir la página de esta columna" title="Abrir la página de esta columna" data-visor-abrir>{{ icono("externo") }}</a>
 			<button type="button" class="inline-flex size-11 items-center justify-center rounded-full transition hover:bg-white/10" aria-label="Cerrar" data-visor-cerrar>{{ icono("cerrar", "size-6") }}</button>
 		</div>
 		<div class="relative flex min-h-0 flex-1 items-start justify-center overflow-auto px-0 pb-4 sm:px-16" data-visor-zona>

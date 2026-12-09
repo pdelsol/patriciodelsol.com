@@ -1,0 +1,8 @@
+{
+  "name": "Patricio del Sol – PhD Stanford University",
+  "short_name": "Patricio del Sol",
+  "icons": [{ "src": "/images/icono-192.png", "sizes": "192x192", "type": "image/png" }],
+  "theme_color": "#003d51",
+  "background_color": "#ffffff",
+  "display": "browser"
+}

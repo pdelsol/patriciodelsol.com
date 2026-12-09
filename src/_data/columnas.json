@@ -3,103 +3,120 @@
     "id": "Huang",
     "titulo": "La mente de Jensen Huang",
     "fecha": "noviembre 2026",
-    "archivo": "/images/2026-11-17-la-mente-de-jensen-huang.jpg"
+    "archivo": "/images/2026-11-17-la-mente-de-jensen-huang.jpg",
+    "slug": "la-mente-de-jensen-huang"
   },
   {
     "id": "AmorAntidepresivo",
     "titulo": "El amor es antidepresivo",
     "fecha": "noviembre 2026",
-    "archivo": "/images/2026-11-11-el-amor-es-antidepresivo.jpg"
+    "archivo": "/images/2026-11-11-el-amor-es-antidepresivo.jpg",
+    "slug": "el-amor-es-antidepresivo"
   },
   {
     "id": "VivirConEstrategia",
     "titulo": "El arte de vivir con estrategia",
     "fecha": "septiembre 2026",
-    "archivo": "/images/2026-09-24-el-arte-de-vivir-con-estrategia.jpg"
+    "archivo": "/images/2026-09-24-el-arte-de-vivir-con-estrategia.jpg",
+    "slug": "el-arte-de-vivir-con-estrategia"
   },
   {
     "id": "IA humanidad",
     "titulo": "La IA nos impulsa a ser más humanos",
     "fecha": "agosto 2026",
-    "archivo": "/images/2026-08-10-la-ia-nos-impulsa-a-ser-mas-humanos.jpg"
+    "archivo": "/images/2026-08-10-la-ia-nos-impulsa-a-ser-mas-humanos.jpg",
+    "slug": "la-ia-nos-impulsa-a-ser-mas-humanos"
   },
   {
     "id": "IAVentajaCompetitiva",
     "titulo": "IA urgente, pero al servicio de tu ventaja competitiva",
     "fecha": "junio 2026",
-    "archivo": "/images/2026-06-24-ia-urgente-pero-al-servicio-de-tu-ventaja-competitiva.jpg"
+    "archivo": "/images/2026-06-24-ia-urgente-pero-al-servicio-de-tu-ventaja-competitiva.jpg",
+    "slug": "ia-urgente-pero-al-servicio-de-tu-ventaja-competitiva"
   },
   {
     "id": "MentalidadCrecimiento",
     "titulo": "La mentalidad del crecimiento tiene una poderosa opositora",
     "fecha": "mayo 2026",
-    "archivo": "/images/2026-05-11-la-mentalidad-del-crecimiento-tiene-una-poderosa-opositora.jpg"
+    "archivo": "/images/2026-05-11-la-mentalidad-del-crecimiento-tiene-una-poderosa-opositora.jpg",
+    "slug": "la-mentalidad-del-crecimiento-tiene-una-poderosa-opositora"
   },
   {
     "id": "CriaturaIA",
     "titulo": "Engendré una criatura IA ¡Voilà!",
     "fecha": "marzo 2026",
-    "archivo": "/images/2026-03-26-engendre-una-criatura-ia-voila.jpg"
+    "archivo": "/images/2026-03-26-engendre-una-criatura-ia-voila.jpg",
+    "slug": "engendre-una-criatura-ia-voila"
   },
   {
     "id": "Legado",
     "titulo": "Legado involuntario de Boric",
     "fecha": "marzo 2026",
-    "archivo": "/images/2026-02-24-legado-involuntario-de-boric.jpg"
+    "archivo": "/images/2026-02-24-legado-involuntario-de-boric.jpg",
+    "slug": "legado-involuntario-de-boric"
   },
   {
     "id": "Eros",
     "titulo": "Amor, erotismo y pornografía",
     "fecha": "febrero 2026",
-    "archivo": "/images/2026-02-10-amor-erotismo-y-pornografia.jpg"
+    "archivo": "/images/2026-02-10-amor-erotismo-y-pornografia.jpg",
+    "slug": "amor-erotismo-y-pornografia"
   },
   {
     "id": "DeseosPara2026",
     "titulo": "Ideas &#8220;locas&#8221; para un 2026 lleno de sentido",
     "fecha": "enero 2026",
-    "archivo": "/images/2026-01-01-ideas-locas-para-un-2026-lleno-de-sentido.jpg"
+    "archivo": "/images/2026-01-01-ideas-locas-para-un-2026-lleno-de-sentido.jpg",
+    "slug": "ideas-locas-para-un-2026-lleno-de-sentido"
   },
   {
     "id": "Foco",
     "titulo": "Rara oportunidad",
     "fecha": "diciembre 2025",
-    "archivo": "/images/2025-12-21-rara-oportunidad.jpg"
+    "archivo": "/images/2025-12-21-rara-oportunidad.jpg",
+    "slug": "rara-oportunidad"
   },
   {
     "id": "DestrucciónCreativa",
     "titulo": "Destrucción + creatividad = crecimiento",
     "fecha": "noviembre 2025",
-    "archivo": "/images/2025-11-27-destruccion-creatividad-crecimiento.jpg"
+    "archivo": "/images/2025-11-27-destruccion-creatividad-crecimiento.jpg",
+    "slug": "destruccion-creatividad-crecimiento"
   },
   {
     "id": "Cobardes",
     "titulo": "La fortuna no favorece a los cobardes",
     "fecha": "octubre 2025",
-    "archivo": "/images/2025-10-15-la-fortuna-no-favorece-a-los-cobardes.jpg"
+    "archivo": "/images/2025-10-15-la-fortuna-no-favorece-a-los-cobardes.jpg",
+    "slug": "la-fortuna-no-favorece-a-los-cobardes"
   },
   {
     "id": "Valientes",
     "titulo": "Es el tiempo de los valientes",
     "fecha": "septiembre 2025",
-    "archivo": "/images/2025-09-09-es-el-tiempo-de-los-valientes.jpg"
+    "archivo": "/images/2025-09-09-es-el-tiempo-de-los-valientes.jpg",
+    "slug": "es-el-tiempo-de-los-valientes"
   },
   {
     "id": "Sirenas",
     "titulo": "Sirenas que hechizan a los estrategas",
     "fecha": "agosto 2025",
-    "archivo": "/images/2025-08-29-sirenas-que-hechizan-a-los-estrategas.jpg"
+    "archivo": "/images/2025-08-29-sirenas-que-hechizan-a-los-estrategas.jpg",
+    "slug": "sirenas-que-hechizan-a-los-estrategas"
   },
   {
     "id": "Esperanza",
     "titulo": "Optimismo + duda = esperanza",
     "fecha": "julio 2025",
-    "archivo": "/images/2025-07-16-optimismo-duda-esperanza.jpg"
+    "archivo": "/images/2025-07-16-optimismo-duda-esperanza.jpg",
+    "slug": "optimismo-duda-esperanza"
   },
   {
     "id": "Lanzamiento",
     "titulo": "Seminario Radio Agricultura &#8220;Efecto Red 2025&#8221;",
     "fecha": "junio 2025",
-    "archivo": "/images/2025-06-22-seminario-radio-agricultura-efecto-red-2025.jpg"
+    "archivo": "/images/2025-06-22-seminario-radio-agricultura-efecto-red-2025.jpg",
+    "slug": "seminario-radio-agricultura-efecto-red-2025"
   },
   {
     "id": "VideoLanzamiento",
@@ -111,427 +128,498 @@
     "id": "Ignorantes",
     "titulo": "Somos unos ignorantes, asumámoslo",
     "fecha": "junio 2025",
-    "archivo": "/images/2025-06-13-somos-unos-ignorantes-asumamoslo.png"
+    "archivo": "/images/2025-06-13-somos-unos-ignorantes-asumamoslo.png",
+    "slug": "somos-unos-ignorantes-asumamoslo"
   },
   {
     "id": "Vinculos",
     "titulo": "Efecto red: vínculos que enriquecen",
     "fecha": "mayo 2025",
-    "archivo": "/images/2025-05-27-efecto-red-vinculos-que-enriquecen.jpg"
+    "archivo": "/images/2025-05-27-efecto-red-vinculos-que-enriquecen.jpg",
+    "slug": "efecto-red-vinculos-que-enriquecen"
   },
   {
     "id": "Creatividad2",
     "titulo": "No queda otra que colgarse de la creatividad",
     "fecha": "abril 2025",
-    "archivo": "/images/2025-04-30-no-queda-otra-que-colgarse-de-la-creatividad.jpg"
+    "archivo": "/images/2025-04-30-no-queda-otra-que-colgarse-de-la-creatividad.jpg",
+    "slug": "no-queda-otra-que-colgarse-de-la-creatividad"
   },
   {
     "id": "Creatividad",
     "titulo": "Más creatividad, caramba",
     "fecha": "abril 2025",
-    "archivo": "/images/2025-04-12-mas-creatividad-caramba.jpg"
+    "archivo": "/images/2025-04-12-mas-creatividad-caramba.jpg",
+    "slug": "mas-creatividad-caramba"
   },
   {
     "id": "GG",
     "titulo": "Gerentes generales sin tiempo para la estrategia",
     "fecha": "marzo 2025",
-    "archivo": "/images/2025-03-17-gerentes-generales-sin-tiempo-para-la-estrategia.png"
+    "archivo": "/images/2025-03-17-gerentes-generales-sin-tiempo-para-la-estrategia.png",
+    "slug": "gerentes-generales-sin-tiempo-para-la-estrategia"
   },
   {
     "id": "Dinero",
     "titulo": "Lo que el dinero no puede comprar",
     "fecha": "enero 2025",
-    "archivo": "/images/2025-01-29-lo-que-el-dinero-no-puede-comprar.png"
+    "archivo": "/images/2025-01-29-lo-que-el-dinero-no-puede-comprar.png",
+    "slug": "lo-que-el-dinero-no-puede-comprar"
   },
   {
     "id": "MC2",
     "titulo": "Nada que reclamar&#8230;pero sin ella soy la mitad",
     "fecha": "enero 2025",
-    "archivo": "/images/2025-01-11-nada-que-reclamar-pero-sin-ella-soy-la-mitad.png"
+    "archivo": "/images/2025-01-11-nada-que-reclamar-pero-sin-ella-soy-la-mitad.png",
+    "slug": "nada-que-reclamar-pero-sin-ella-soy-la-mitad"
   },
   {
     "id": "MC1",
     "titulo": "Nada que reclamar",
     "fecha": "noviembre 2024",
-    "archivo": "/images/2024-11-15-nada-que-reclamar.png"
+    "archivo": "/images/2024-11-15-nada-que-reclamar.png",
+    "slug": "nada-que-reclamar"
   },
   {
     "id": "Principito",
     "titulo": "El Principito y el efecto red",
     "fecha": "noviembre 2024",
-    "archivo": "/images/2024-11-13-el-principito-y-el-efecto-red.png"
+    "archivo": "/images/2024-11-13-el-principito-y-el-efecto-red.png",
+    "slug": "el-principito-y-el-efecto-red"
   },
   {
     "id": "Universidades Política",
     "titulo": "Harari, universidades y política",
     "fecha": "septiembre 2024",
-    "archivo": "/images/2024-09-30-harari-universidades-y-politica.png"
+    "archivo": "/images/2024-09-30-harari-universidades-y-politica.png",
+    "slug": "harari-universidades-y-politica"
   },
   {
     "id": "IA",
     "titulo": "El uso inteligente de la Inteligencia Artificial",
     "fecha": "septiembre 2024",
-    "archivo": "/images/2024-09-26-el-uso-inteligente-de-la-inteligencia-artificial.png"
+    "archivo": "/images/2024-09-26-el-uso-inteligente-de-la-inteligencia-artificial.png",
+    "slug": "el-uso-inteligente-de-la-inteligencia-artificial"
   },
   {
     "id": "ApplevsNvidia",
     "titulo": "Apple sabe muchas cosas, pero Nvidia sabe una importante",
     "fecha": "agosto 2024",
-    "archivo": "/images/2024-08-06-apple-sabe-muchas-cosas-pero-nvidia-sabe-una-importante.png"
+    "archivo": "/images/2024-08-06-apple-sabe-muchas-cosas-pero-nvidia-sabe-una-importante.png",
+    "slug": "apple-sabe-muchas-cosas-pero-nvidia-sabe-una-importante"
   },
   {
     "id": "zorro",
     "titulo": "El erizo, el zorro y el merluzo",
     "fecha": "junio 2024",
-    "archivo": "/images/2024-06-14-el-erizo-el-zorro-y-el-merluzo.png"
+    "archivo": "/images/2024-06-14-el-erizo-el-zorro-y-el-merluzo.png",
+    "slug": "el-erizo-el-zorro-y-el-merluzo"
   },
   {
     "id": "Cuenta pública",
     "titulo": "Cuenta Pública",
     "fecha": "junio 2024",
-    "archivo": "/images/2024-06-02-cuenta-publica.jpg"
+    "archivo": "/images/2024-06-02-cuenta-publica.jpg",
+    "slug": "cuenta-publica"
   },
   {
     "id": "meritocracia",
     "titulo": "Meritocracia sin competir",
     "fecha": "abril 2024",
-    "archivo": "/images/2024-04-25-meritocracia-sin-competir.png"
+    "archivo": "/images/2024-04-25-meritocracia-sin-competir.png",
+    "slug": "meritocracia-sin-competir"
   },
   {
     "id": "confío",
     "titulo": "Confío en mi empresa",
     "fecha": "abril 2024",
-    "archivo": "/images/2024-04-21-confio-en-mi-empresa.jpg"
+    "archivo": "/images/2024-04-21-confio-en-mi-empresa.jpg",
+    "slug": "confio-en-mi-empresa"
   },
   {
     "id": "Autoflagelantes optimistas",
     "titulo": "Autoflagelantes optimistas",
     "fecha": "marzo 2024",
-    "archivo": "/images/2024-03-07-autoflagelantes-optimistas.jpg"
+    "archivo": "/images/2024-03-07-autoflagelantes-optimistas.jpg",
+    "slug": "autoflagelantes-optimistas"
   },
   {
     "id": "Peso Pluma y Narcos",
     "titulo": "Peso Pluma y los narcos",
     "fecha": "febrero 2024",
-    "archivo": "/images/2024-02-24-peso-pluma-y-los-narcos.jpg"
+    "archivo": "/images/2024-02-24-peso-pluma-y-los-narcos.jpg",
+    "slug": "peso-pluma-y-los-narcos"
   },
   {
     "id": "Peso Pluma",
     "titulo": "Peso Pluma",
     "fecha": "enero 2024",
-    "archivo": "/images/2024-01-24-peso-pluma.jpg"
+    "archivo": "/images/2024-01-24-peso-pluma.jpg",
+    "slug": "peso-pluma"
   },
   {
     "id": "Viendo",
     "titulo": "Viendo lo que los otros no ven",
     "fecha": "enero 2024",
-    "archivo": "/images/2024-01-17-viendo-lo-que-los-otros-no-ven.jpg"
+    "archivo": "/images/2024-01-17-viendo-lo-que-los-otros-no-ven.jpg",
+    "slug": "viendo-lo-que-los-otros-no-ven"
   },
   {
     "id": "SQMCodelco",
     "titulo": "SQM, la única opción",
     "fecha": "enero 2024",
-    "archivo": "/images/2024-01-10-sqm-la-unica-opcion.jpg"
+    "archivo": "/images/2024-01-10-sqm-la-unica-opcion.jpg",
+    "slug": "sqm-la-unica-opcion"
   },
   {
     "id": "MejoraContinua",
     "titulo": "Ganó la mejora continua",
     "fecha": "diciembre 2023",
-    "archivo": "/images/2023-12-22-gano-la-mejora-continua.jpg"
+    "archivo": "/images/2023-12-22-gano-la-mejora-continua.jpg",
+    "slug": "gano-la-mejora-continua"
   },
   {
     "id": "30años",
     "titulo": "Retorno al progreso gradual",
     "fecha": "diciembre 2023",
-    "archivo": "/images/2023-12-18-retorno-al-progreso-gradual.jpg"
+    "archivo": "/images/2023-12-18-retorno-al-progreso-gradual.jpg",
+    "slug": "retorno-al-progreso-gradual"
   },
   {
     "id": "Vipassana",
     "titulo": "El Everest de la mente",
     "fecha": "noviembre 2023",
-    "archivo": "/images/2023-11-14-el-everest-de-la-mente.png"
+    "archivo": "/images/2023-11-14-el-everest-de-la-mente.png",
+    "slug": "el-everest-de-la-mente"
   },
   {
     "id": "permisos",
     "titulo": "El subdesarrollo es un pantano de permisos y colas",
     "fecha": "septiembre 2023",
-    "archivo": "/images/2023-09-22-el-subdesarrollo-es-un-pantano-de-permisos-y-colas.png"
+    "archivo": "/images/2023-09-22-el-subdesarrollo-es-un-pantano-de-permisos-y-colas.png",
+    "slug": "el-subdesarrollo-es-un-pantano-de-permisos-y-colas"
   },
   {
     "id": "matematica",
     "titulo": "Alzas en las cuentas de luz",
     "fecha": "septiembre 2023",
-    "archivo": "/images/2023-09-02-alzas-en-las-cuentas-de-luz.png"
+    "archivo": "/images/2023-09-02-alzas-en-las-cuentas-de-luz.png",
+    "slug": "alzas-en-las-cuentas-de-luz"
   },
   {
     "id": "pobreza",
     "titulo": "La pobreza según Quiroz",
     "fecha": "agosto 2023",
-    "archivo": "/images/2023-08-07-la-pobreza-segun-quiroz.png"
+    "archivo": "/images/2023-08-07-la-pobreza-segun-quiroz.png",
+    "slug": "la-pobreza-segun-quiroz"
   },
   {
     "id": "Analogias",
     "titulo": "Creativos, fantasiosos y delirantes",
     "fecha": "agosto 2023",
-    "archivo": "/images/2023-08-04-creativos-fantasiosos-y-delirantes.png"
+    "archivo": "/images/2023-08-04-creativos-fantasiosos-y-delirantes.png",
+    "slug": "creativos-fantasiosos-y-delirantes"
   },
   {
     "id": "EdwardsChatGPT",
     "titulo": "Sebastián Edwards y ChatGPT",
     "fecha": "julio 2023",
-    "archivo": "/images/2023-07-27-sebastian-edwards-y-chatgpt.png"
+    "archivo": "/images/2023-07-27-sebastian-edwards-y-chatgpt.png",
+    "slug": "sebastian-edwards-y-chatgpt"
   },
   {
     "id": "Anticrecimiento",
     "titulo": "Anticrecimiento",
     "fecha": "julio 2023",
-    "archivo": "/images/2023-07-22-anticrecimiento.png"
+    "archivo": "/images/2023-07-22-anticrecimiento.png",
+    "slug": "anticrecimiento"
   },
   {
     "id": "Regulador",
     "titulo": "Estado regulador",
     "fecha": "junio 2023",
-    "archivo": "/images/2023-06-18-estado-regulador.png"
+    "archivo": "/images/2023-06-18-estado-regulador.png",
+    "slug": "estado-regulador"
   },
   {
     "id": "Deleitar",
     "titulo": "La estrategia es deleitar",
     "fecha": "junio 2023",
-    "archivo": "/images/2023-06-15-la-estrategia-es-deleitar.png"
+    "archivo": "/images/2023-06-15-la-estrategia-es-deleitar.png",
+    "slug": "la-estrategia-es-deleitar"
   },
   {
     "id": "EstatalvsPrivada",
     "titulo": "Estatal versus privada",
     "fecha": "junio 2023",
-    "archivo": "/images/2023-06-14-estatal-versus-privada.png"
+    "archivo": "/images/2023-06-14-estatal-versus-privada.png",
+    "slug": "estatal-versus-privada"
   },
   {
     "id": "MejorQEstatal",
     "titulo": "Mejores que las estatales",
     "fecha": "junio 2023",
-    "archivo": "/images/2023-06-12-mejores-que-las-estatales.png"
+    "archivo": "/images/2023-06-12-mejores-que-las-estatales.png",
+    "slug": "mejores-que-las-estatales"
   },
   {
     "id": "3horas1/2",
     "titulo": "Tres horas y media",
     "fecha": "junio 2023",
-    "archivo": "/images/2023-06-04-tres-horas-y-media.png"
+    "archivo": "/images/2023-06-04-tres-horas-y-media.png",
+    "slug": "tres-horas-y-media"
   },
   {
     "id": "ChatGPT",
     "titulo": "ChatGPT alucina",
     "fecha": "abril 2023",
-    "archivo": "/images/2023-04-27-chatgpt-alucina.png"
+    "archivo": "/images/2023-04-27-chatgpt-alucina.png",
+    "slug": "chatgpt-alucina"
   },
   {
     "id": "Sentimientos",
     "titulo": "Surfear la internet requiere conocerse a uno mismo",
     "fecha": "marzo 2023",
-    "archivo": "/images/2023-03-09-surfear-la-internet-requiere-conocerse-a-uno-mismo.jpg"
+    "archivo": "/images/2023-03-09-surfear-la-internet-requiere-conocerse-a-uno-mismo.jpg",
+    "slug": "surfear-la-internet-requiere-conocerse-a-uno-mismo"
   },
   {
     "id": "Talentos",
     "titulo": "Foco en potenciar fortalezas, no en corregir debilidades",
     "fecha": "enero 2023",
-    "archivo": "/images/2023-01-18-foco-en-potenciar-fortalezas-no-en-corregir-debilidades.jpg"
+    "archivo": "/images/2023-01-18-foco-en-potenciar-fortalezas-no-en-corregir-debilidades.jpg",
+    "slug": "foco-en-potenciar-fortalezas-no-en-corregir-debilidades"
   },
   {
     "id": "expertos",
     "titulo": "¿Para qué expertos?",
     "fecha": "diciembre 2022",
-    "archivo": "/images/2022-12-19-para-que-expertos.jpg"
+    "archivo": "/images/2022-12-19-para-que-expertos.jpg",
+    "slug": "para-que-expertos"
   },
   {
     "id": "SonLasDecisiones",
     "titulo": "Son las duras decisiones, no el seductivo storytelling",
     "fecha": "noviembre 2022",
-    "archivo": "/images/2022-11-23-son-las-duras-decisiones-no-el-seductivo-storytelling.png"
+    "archivo": "/images/2022-11-23-son-las-duras-decisiones-no-el-seductivo-storytelling.png",
+    "slug": "son-las-duras-decisiones-no-el-seductivo-storytelling"
   },
   {
     "id": "Música",
     "titulo": "La razón y la música",
     "fecha": "octubre 2022",
-    "archivo": "/images/2022-10-07-la-razon-y-la-musica.png"
+    "archivo": "/images/2022-10-07-la-razon-y-la-musica.png",
+    "slug": "la-razon-y-la-musica"
   },
   {
     "id": "Dados",
     "titulo": "Dios y los dados",
     "fecha": "agosto 2022",
-    "archivo": "/images/2022-08-29-dios-y-los-dados.png"
+    "archivo": "/images/2022-08-29-dios-y-los-dados.png",
+    "slug": "dios-y-los-dados"
   },
   {
     "id": "Saltos",
     "titulo": "Saltos sin retorno a la dimensión desconocida no se deciden con el método de ensayo y error",
     "fecha": "agosto 2022",
-    "archivo": "/images/2022-08-16-saltos-sin-retorno-a-la-dimension-desconocida-no-se-deciden.png"
+    "archivo": "/images/2022-08-16-saltos-sin-retorno-a-la-dimension-desconocida-no-se-deciden.png",
+    "slug": "saltos-sin-retorno-a-la-dimension-desconocida-no-se-deciden"
   },
   {
     "id": "Inteligentes",
     "titulo": "Chilenos inteligentes",
     "fecha": "junio 2022",
-    "archivo": "/images/2022-06-29-chilenos-inteligentes.png"
+    "archivo": "/images/2022-06-29-chilenos-inteligentes.png",
+    "slug": "chilenos-inteligentes"
   },
   {
     "id": "OKR",
     "titulo": "OKR: Paso a paso hacia objetivos bien definidos",
     "fecha": "junio 2022",
-    "archivo": "/images/2022-06-22-okr-paso-a-paso-hacia-objetivos-bien-definidos.png"
+    "archivo": "/images/2022-06-22-okr-paso-a-paso-hacia-objetivos-bien-definidos.png",
+    "slug": "okr-paso-a-paso-hacia-objetivos-bien-definidos"
   },
   {
     "id": "Polizones",
     "titulo": "Convencionales polizones",
     "fecha": "mayo 2022",
-    "archivo": "/images/2022-05-12-convencionales-polizones.png"
+    "archivo": "/images/2022-05-12-convencionales-polizones.png",
+    "slug": "convencionales-polizones"
   },
   {
     "id": "Plataformas",
     "titulo": "El delirio de las plataformas",
     "fecha": "mayo 2022",
-    "archivo": "/images/2022-05-06-el-delirio-de-las-plataformas.png"
+    "archivo": "/images/2022-05-06-el-delirio-de-las-plataformas.png",
+    "slug": "el-delirio-de-las-plataformas"
   },
   {
     "id": "PPD",
     "titulo": "¿Un nuevo partido por la democracia?",
     "fecha": "abril 2022",
-    "archivo": "/images/2022-04-15-un-nuevo-partido-por-la-democracia.png"
+    "archivo": "/images/2022-04-15-un-nuevo-partido-por-la-democracia.png",
+    "slug": "un-nuevo-partido-por-la-democracia"
   },
   {
     "id": "Racionalidad",
     "titulo": "Más racionalidad, ¡caramba!",
     "fecha": "marzo 2022",
-    "archivo": "/images/2022-03-18-mas-racionalidad-caramba.png"
+    "archivo": "/images/2022-03-18-mas-racionalidad-caramba.png",
+    "slug": "mas-racionalidad-caramba"
   },
   {
     "id": "Empatía",
     "titulo": "Me la juego por la empatía",
     "fecha": "enero 2022",
-    "archivo": "/images/2022-01-27-me-la-juego-por-la-empatia.png"
+    "archivo": "/images/2022-01-27-me-la-juego-por-la-empatia.png",
+    "slug": "me-la-juego-por-la-empatia"
   },
   {
     "id": "Beatles",
     "titulo": "El lado pelusón de los Beatles",
     "fecha": "diciembre 2021",
-    "archivo": "/images/2021-12-08-el-lado-peluson-de-los-beatles.png"
+    "archivo": "/images/2021-12-08-el-lado-peluson-de-los-beatles.png",
+    "slug": "el-lado-peluson-de-los-beatles"
   },
   {
     "id": "Bayes",
     "titulo": "De maniacodepresivos a bayesianos",
     "fecha": "noviembre 2021",
-    "archivo": "/images/2021-11-16-de-maniacodepresivos-a-bayesianos.png"
+    "archivo": "/images/2021-11-16-de-maniacodepresivos-a-bayesianos.png",
+    "slug": "de-maniacodepresivos-a-bayesianos"
   },
   {
     "id": "TeoríadeJuegos",
     "titulo": "Teoría de juegos en el Congreso",
     "fecha": "noviembre 2021",
-    "archivo": "/images/2021-11-09-teoria-de-juegos-en-el-congreso.jpg"
+    "archivo": "/images/2021-11-09-teoria-de-juegos-en-el-congreso.jpg",
+    "slug": "teoria-de-juegos-en-el-congreso"
   },
   {
     "id": "racionalidad",
     "titulo": "Senadores ante el cuarto retiro",
     "fecha": "noviembre 2021",
-    "archivo": "/images/2021-11-02-senadores-ante-el-cuarto-retiro.jpg"
+    "archivo": "/images/2021-11-02-senadores-ante-el-cuarto-retiro.jpg",
+    "slug": "senadores-ante-el-cuarto-retiro"
   },
   {
     "id": "bullshit",
     "titulo": "Paremos el bullshit",
     "fecha": "septiembre 2021",
-    "archivo": "/images/2021-09-29-paremos-el-bullshit.jpg"
+    "archivo": "/images/2021-09-29-paremos-el-bullshit.jpg",
+    "slug": "paremos-el-bullshit"
   },
   {
     "id": "preguntémosle",
     "titulo": "Preguntémosle a diversas mentes abiertas y competentes",
     "fecha": "agosto 2021",
-    "archivo": "/images/2021-08-23-preguntemosle-a-diversas-mentes-abiertas-y-competentes.png"
+    "archivo": "/images/2021-08-23-preguntemosle-a-diversas-mentes-abiertas-y-competentes.png",
+    "slug": "preguntemosle-a-diversas-mentes-abiertas-y-competentes"
   },
   {
     "id": "Ignorantes",
     "titulo": "Somos unos ignorantes",
     "fecha": "julio 2021",
-    "archivo": "/images/2021-07-20-somos-unos-ignorantes.jpg"
+    "archivo": "/images/2021-07-20-somos-unos-ignorantes.jpg",
+    "slug": "somos-unos-ignorantes"
   },
   {
     "id": "Antiautoritarismo",
     "titulo": "Una Constitución que instale el círculo virtuoso del antiautoritarismo",
     "fecha": "julio 2021",
-    "archivo": "/images/2021-07-14-una-constitucion-que-instale-el-circulo-virtuoso-del.png"
+    "archivo": "/images/2021-07-14-una-constitucion-que-instale-el-circulo-virtuoso-del.png",
+    "slug": "una-constitucion-que-instale-el-circulo-virtuoso-del"
   },
   {
     "id": "China",
     "titulo": "Conocemos China mucho menos de lo que deberíamos",
     "fecha": "junio 2021",
-    "archivo": "/images/2021-06-07-conocemos-china-mucho-menos-de-lo-que-deberiamos.jpg"
+    "archivo": "/images/2021-06-07-conocemos-china-mucho-menos-de-lo-que-deberiamos.jpg",
+    "slug": "conocemos-china-mucho-menos-de-lo-que-deberiamos"
   },
   {
     "id": "PorQueFracasan",
     "titulo": "Por qué fracasan los países",
     "fecha": "mayo 2021",
-    "archivo": "/images/2021-05-17-por-que-fracasan-los-paises.png"
+    "archivo": "/images/2021-05-17-por-que-fracasan-los-paises.png",
+    "slug": "por-que-fracasan-los-paises"
   },
   {
     "id": "10%",
     "titulo": "Rentas vitalicias 10% menores",
     "fecha": "mayo 2021",
-    "archivo": "/images/2021-05-04-rentas-vitalicias-10-menores.png"
+    "archivo": "/images/2021-05-04-rentas-vitalicias-10-menores.png",
+    "slug": "rentas-vitalicias-10-menores"
   },
   {
     "id": "oficinas",
     "titulo": "Oficinas: de cuchitriles a espacios culturales",
     "fecha": "abril 2021",
-    "archivo": "/images/2021-04-29-oficinas-de-cuchitriles-a-espacios-culturales.png"
+    "archivo": "/images/2021-04-29-oficinas-de-cuchitriles-a-espacios-culturales.png",
+    "slug": "oficinas-de-cuchitriles-a-espacios-culturales"
   },
   {
     "id": "Estafa",
     "titulo": "Mentirosos y estafadores digitales",
     "fecha": "marzo 2021",
-    "archivo": "/images/2021-03-19-mentirosos-y-estafadores-digitales.png"
+    "archivo": "/images/2021-03-19-mentirosos-y-estafadores-digitales.png",
+    "slug": "mentirosos-y-estafadores-digitales"
   },
   {
     "id": "Toque de queda",
     "titulo": "Toque de queda",
     "fecha": "marzo 2021",
-    "archivo": "/images/2021-03-13-toque-de-queda.png"
+    "archivo": "/images/2021-03-13-toque-de-queda.png",
+    "slug": "toque-de-queda"
   },
   {
     "id": "Pensar",
     "titulo": "Pensando, rápido y lento",
     "fecha": "febrero 2021",
-    "archivo": "/images/2021-02-11-pensando-rapido-y-lento.png"
+    "archivo": "/images/2021-02-11-pensando-rapido-y-lento.png",
+    "slug": "pensando-rapido-y-lento"
   },
   {
     "id": "Fake news",
     "titulo": "Cerezas y fake news",
     "fecha": "enero 2021",
-    "archivo": "/images/2021-01-31-cerezas-y-fake-news.png"
+    "archivo": "/images/2021-01-31-cerezas-y-fake-news.png",
+    "slug": "cerezas-y-fake-news"
   },
   {
     "id": "EconomíaDigital",
     "titulo": "Economía digital",
     "fecha": "enero 2021",
-    "archivo": "/images/2021-01-22-economia-digital.png"
+    "archivo": "/images/2021-01-22-economia-digital.png",
+    "slug": "economia-digital"
   },
   {
     "id": "google",
     "titulo": "Todas las respuestas están a la mano",
     "fecha": "enero 2021",
-    "archivo": "/images/2021-01-05-todas-las-respuestas-estan-a-la-mano.png"
+    "archivo": "/images/2021-01-05-todas-las-respuestas-estan-a-la-mano.png",
+    "slug": "todas-las-respuestas-estan-a-la-mano"
   },
   {
     "id": "rechazarlamentira",
     "titulo": "Dogmatismo versus actitud científica",
     "fecha": "diciembre 2020",
-    "archivo": "/images/2020-12-25-dogmatismo-versus-actitud-cientifica.png"
+    "archivo": "/images/2020-12-25-dogmatismo-versus-actitud-cientifica.png",
+    "slug": "dogmatismo-versus-actitud-cientifica"
   },
   {
     "id": "Storytelling",
     "titulo": "Un storytelling claro y simple como la verdad moviliza a la estrategia",
     "fecha": "noviembre 2020",
-    "archivo": "/images/2020-11-27-un-storytelling-claro-y-simple-como-la-verdad-moviliza-a-la.png"
+    "archivo": "/images/2020-11-27-un-storytelling-claro-y-simple-como-la-verdad-moviliza-a-la.png",
+    "slug": "un-storytelling-claro-y-simple-como-la-verdad-moviliza-a-la"
   },
   {
     "id": "Optimismo",
     "titulo": "El optimismo tiene la razón",
     "fecha": "noviembre 2020",
-    "archivo": "/images/2020-11-23-el-optimismo-tiene-la-razon.png"
+    "archivo": "/images/2020-11-23-el-optimismo-tiene-la-razon.png",
+    "slug": "el-optimismo-tiene-la-razon"
   },
   {
     "id": "lanzamiento",
@@ -543,241 +631,281 @@
     "id": "Fragmentos1",
     "titulo": "Fragmentos libro Efecto Red Parte 1",
     "fecha": "noviembre 2020",
-    "archivo": "/images/2020-11-02-fragmentos-libro-efecto-red-parte-1.png"
+    "archivo": "/images/2020-11-02-fragmentos-libro-efecto-red-parte-1.png",
+    "slug": "fragmentos-libro-efecto-red-parte-1"
   },
   {
     "id": "Fragmentos1",
     "titulo": "Fragmentos libro Efecto Red Parte 2",
     "fecha": "noviembre 2020",
-    "archivo": "/images/2020-11-02-fragmentos-libro-efecto-red-parte-2.png"
+    "archivo": "/images/2020-11-02-fragmentos-libro-efecto-red-parte-2.png",
+    "slug": "fragmentos-libro-efecto-red-parte-2"
   },
   {
     "id": "Fragmentos3",
     "titulo": "Fragmentos libro Efecto Red Parte 3",
     "fecha": "noviembre 2020",
-    "archivo": "/images/2020-11-02-fragmentos-libro-efecto-red-parte-3.png"
+    "archivo": "/images/2020-11-02-fragmentos-libro-efecto-red-parte-3.png",
+    "slug": "fragmentos-libro-efecto-red-parte-3"
   },
   {
     "id": "Dormir",
     "titulo": "Las ocho horas no son negociables",
     "fecha": "octubre 2020",
-    "archivo": "/images/2020-10-21-las-ocho-horas-no-son-negociables.png"
+    "archivo": "/images/2020-10-21-las-ocho-horas-no-son-negociables.png",
+    "slug": "las-ocho-horas-no-son-negociables"
   },
   {
     "id": "2/3",
     "titulo": "2/3 alcanzado circularmente",
     "fecha": "septiembre 2020",
-    "archivo": "/images/2020-09-30-2-3-alcanzado-circularmente.png"
+    "archivo": "/images/2020-09-30-2-3-alcanzado-circularmente.png",
+    "slug": "2-3-alcanzado-circularmente"
   },
   {
     "id": "TheGame",
     "titulo": "El futuro será de quienes sepan surfear las olas del ultramundo digital",
     "fecha": "septiembre 2020",
-    "archivo": "/images/2020-09-14-el-futuro-sera-de-quienes-sepan-surfear-las-olas-del.png"
+    "archivo": "/images/2020-09-14-el-futuro-sera-de-quienes-sepan-surfear-las-olas-del.png",
+    "slug": "el-futuro-sera-de-quienes-sepan-surfear-las-olas-del"
   },
   {
     "id": "Reputación",
     "titulo": "Resolvamos las disputas antes que escalen",
     "fecha": "agosto 2020",
-    "archivo": "/images/2020-08-06-resolvamos-las-disputas-antes-que-escalen.png"
+    "archivo": "/images/2020-08-06-resolvamos-las-disputas-antes-que-escalen.png",
+    "slug": "resolvamos-las-disputas-antes-que-escalen"
   },
   {
     "id": "Predicciones",
     "titulo": "Nos tienen a todos confundidos",
     "fecha": "junio 2020",
-    "archivo": "/images/2020-06-30-nos-tienen-a-todos-confundidos.png"
+    "archivo": "/images/2020-06-30-nos-tienen-a-todos-confundidos.png",
+    "slug": "nos-tienen-a-todos-confundidos"
   },
   {
     "id": "VerOportunidades2",
     "titulo": "Ver también las oportunidades",
     "fecha": "junio 2020",
-    "archivo": "/images/2020-06-27-ver-tambien-las-oportunidades.png"
+    "archivo": "/images/2020-06-27-ver-tambien-las-oportunidades.png",
+    "slug": "ver-tambien-las-oportunidades"
   },
   {
     "id": "VerOportunidades",
     "titulo": "El desafío de ver también las oportunidades",
     "fecha": "mayo 2020",
-    "archivo": "/images/2020-05-22-el-desafio-de-ver-tambien-las-oportunidades.png"
+    "archivo": "/images/2020-05-22-el-desafio-de-ver-tambien-las-oportunidades.png",
+    "slug": "el-desafio-de-ver-tambien-las-oportunidades"
   },
   {
     "id": "OportunidadUniversidad",
     "titulo": "La oportunidad para las universidades",
     "fecha": "mayo 2020",
-    "archivo": "/images/2020-05-18-la-oportunidad-para-las-universidades.png"
+    "archivo": "/images/2020-05-18-la-oportunidad-para-las-universidades.png",
+    "slug": "la-oportunidad-para-las-universidades"
   },
   {
     "id": "antídoto",
     "titulo": "Coronavirus:¿el antídoto contra el estallido social?",
     "fecha": "abril 2020",
-    "archivo": "/images/2020-04-15-coronavirus-el-antidoto-contra-el-estallido-social.png"
+    "archivo": "/images/2020-04-15-coronavirus-el-antidoto-contra-el-estallido-social.png",
+    "slug": "coronavirus-el-antidoto-contra-el-estallido-social"
   },
   {
     "id": "optimista",
     "titulo": "Lo racional es ser optimista",
     "fecha": "marzo 2020",
-    "archivo": "/images/2020-03-09-lo-racional-es-ser-optimista.png"
+    "archivo": "/images/2020-03-09-lo-racional-es-ser-optimista.png",
+    "slug": "lo-racional-es-ser-optimista"
   },
   {
     "id": "Arbitrar",
     "titulo": "Invierte en capacidades para arbitrar la inevitable incertidumbre",
     "fecha": "febrero 2020",
-    "archivo": "/images/2020-02-08-invierte-en-capacidades-para-arbitrar-la-inevitable.png"
+    "archivo": "/images/2020-02-08-invierte-en-capacidades-para-arbitrar-la-inevitable.png",
+    "slug": "invierte-en-capacidades-para-arbitrar-la-inevitable"
   },
   {
     "id": "psu",
     "titulo": "PSU, monopolio e innovación",
     "fecha": "enero 2020",
-    "archivo": "/images/2020-01-09-psu-monopolio-e-innovacion.png"
+    "archivo": "/images/2020-01-09-psu-monopolio-e-innovacion.png",
+    "slug": "psu-monopolio-e-innovacion"
   },
   {
     "id": "patching",
     "titulo": "Para cambiar como país sin retroceder usemos patching",
     "fecha": "diciembre 2019",
-    "archivo": "/images/2019-12-24-para-cambiar-como-pais-sin-retroceder-usemos-patching.png"
+    "archivo": "/images/2019-12-24-para-cambiar-como-pais-sin-retroceder-usemos-patching.png",
+    "slug": "para-cambiar-como-pais-sin-retroceder-usemos-patching"
   },
   {
     "id": "plataformaviolenta",
     "titulo": "Plataforma de la violencia",
     "fecha": "diciembre 2019",
-    "archivo": "/images/2019-12-01-plataforma-de-la-violencia.png"
+    "archivo": "/images/2019-12-01-plataforma-de-la-violencia.png",
+    "slug": "plataforma-de-la-violencia"
   },
   {
     "id": "ordenpúblicoyefectored",
     "titulo": "Orden público y efecto red",
     "fecha": "noviembre 2019",
-    "archivo": "/images/2019-11-22-orden-publico-y-efecto-red.png"
+    "archivo": "/images/2019-11-22-orden-publico-y-efecto-red.png",
+    "slug": "orden-publico-y-efecto-red"
   },
   {
     "id": "aceleraciones",
     "titulo": "La era de las aceleraciones",
     "fecha": "noviembre 2019",
-    "archivo": "/images/2019-11-14-la-era-de-las-aceleraciones.png"
+    "archivo": "/images/2019-11-14-la-era-de-las-aceleraciones.png",
+    "slug": "la-era-de-las-aceleraciones"
   },
   {
     "id": "feedback",
     "titulo": "Nuevo mundo del trabajo: personas resaltando aciertos no errores",
     "fecha": "octubre 2019",
-    "archivo": "/images/2019-10-07-nuevo-mundo-del-trabajo-personas-resaltando-aciertos-no.png"
+    "archivo": "/images/2019-10-07-nuevo-mundo-del-trabajo-personas-resaltando-aciertos-no.png",
+    "slug": "nuevo-mundo-del-trabajo-personas-resaltando-aciertos-no"
   },
   {
     "id": "CrecimientoRítmico",
     "titulo": "Crecimiento rítmico",
     "fecha": "agosto 2019",
-    "archivo": "/images/2019-08-28-crecimiento-ritmico.png"
+    "archivo": "/images/2019-08-28-crecimiento-ritmico.png",
+    "slug": "crecimiento-ritmico"
   },
   {
     "id": "OKR",
     "titulo": "Nuevo mundo del trabajo: Google alinea el caos con OKR",
     "fecha": "julio 2019",
-    "archivo": "/images/2019-07-19-nuevo-mundo-del-trabajo-google-alinea-el-caos-con-okr.png"
+    "archivo": "/images/2019-07-19-nuevo-mundo-del-trabajo-google-alinea-el-caos-con-okr.png",
+    "slug": "nuevo-mundo-del-trabajo-google-alinea-el-caos-con-okr"
   },
   {
     "id": "VipassanaIngles",
     "titulo": "The Buddha taught emotional intelligence",
     "fecha": "junio 2019",
-    "archivo": "/images/2019-07-01-the-buddha-taught-emotional-intelligence.jpg"
+    "archivo": "/images/2019-07-01-the-buddha-taught-emotional-intelligence.jpg",
+    "slug": "the-buddha-taught-emotional-intelligence"
   },
   {
     "id": "plataforma",
     "titulo": "Todas quieren ser plataformas para cultivar el efecto red",
     "fecha": "junio 2019",
-    "archivo": "/images/2019-06-11-todas-quieren-ser-plataformas-para-cultivar-el-efecto-red.png"
+    "archivo": "/images/2019-06-11-todas-quieren-ser-plataformas-para-cultivar-el-efecto-red.png",
+    "slug": "todas-quieren-ser-plataformas-para-cultivar-el-efecto-red"
   },
   {
     "id": "Vipassana",
     "titulo": "El Buda enseñaba inteligencia emocional",
     "fecha": "mayo 2019",
-    "archivo": "/images/2019-05-02-el-buda-ensenaba-inteligencia-emocional.png"
+    "archivo": "/images/2019-05-02-el-buda-ensenaba-inteligencia-emocional.png",
+    "slug": "el-buda-ensenaba-inteligencia-emocional"
   },
   {
     "id": "ChileAbierto",
     "titulo": "¿Qué tan abierto de verdad es Chile?",
     "fecha": "abril 2019",
-    "archivo": "/images/2019-04-19-que-tan-abierto-de-verdad-es-chile.png"
+    "archivo": "/images/2019-04-19-que-tan-abierto-de-verdad-es-chile.png",
+    "slug": "que-tan-abierto-de-verdad-es-chile"
   },
   {
     "id": "ExternalidadRedResumen",
     "titulo": "La gestión de las externalidades de red es la habilidad clave<br />\ndel liderazgo estratégico en el nuevo mundo digital (resumen)",
     "fecha": "marzo 2019",
-    "archivo": "/images/2019-03-25-la-gestion-de-las-externalidades-de-red-es-la-habilidad.png"
+    "archivo": "/images/2019-03-25-la-gestion-de-las-externalidades-de-red-es-la-habilidad.png",
+    "slug": "2019-03-25-la-gestion-de-las-externalidades-de-red-es-la-habilidad"
   },
   {
     "id": "ExternalidadRed",
     "titulo": "La gestión de las externalidades de red es la habilidad clave<br />\ndel liderazgo estratégico en el nuevo mundo digital",
     "fecha": "marzo 2019",
-    "archivo": "/images/2019-03-22-la-gestion-de-las-externalidades-de-red-es-la-habilidad.png"
+    "archivo": "/images/2019-03-22-la-gestion-de-las-externalidades-de-red-es-la-habilidad.png",
+    "slug": "2019-03-22-la-gestion-de-las-externalidades-de-red-es-la-habilidad"
   },
   {
     "id": "MedidoresInteligentes",
     "titulo": "Medidores inteligentes",
     "fecha": "marzo 2019",
-    "archivo": "/images/2019-03-19-medidores-inteligentes.png"
+    "archivo": "/images/2019-03-19-medidores-inteligentes.png",
+    "slug": "medidores-inteligentes"
   },
   {
     "id": "DesarrolloDigitalResumen",
     "titulo": "Otros países nos aventajan en usar plataformas digitales para corregir la principal causa del subdesarrollo (resumen)",
     "fecha": "febrero 2019",
-    "archivo": "/images/2019-02-13-otros-paises-nos-aventajan-en-usar-plataformas-digitales.png"
+    "archivo": "/images/2019-02-13-otros-paises-nos-aventajan-en-usar-plataformas-digitales.png",
+    "slug": "2019-02-13-otros-paises-nos-aventajan-en-usar-plataformas-digitales"
   },
   {
     "id": "DesarrolloDigital",
     "titulo": "Otros países nos aventajan en usar plataformas digitales para corregir la principal causa del subdesarrollo",
     "fecha": "febrero 2019",
-    "archivo": "/images/2019-02-12-otros-paises-nos-aventajan-en-usar-plataformas-digitales.png"
+    "archivo": "/images/2019-02-12-otros-paises-nos-aventajan-en-usar-plataformas-digitales.png",
+    "slug": "2019-02-12-otros-paises-nos-aventajan-en-usar-plataformas-digitales"
   },
   {
     "id": "Modelo2019Resumen",
     "titulo": "La tarea # 1 del 2019 es reinventar el modelo de negocio (resumen)",
     "fecha": "enero 2019",
-    "archivo": "/images/2019-01-04-la-tarea-1-del-2019-es-reinventar-el-modelo-de-negocio.png"
+    "archivo": "/images/2019-01-04-la-tarea-1-del-2019-es-reinventar-el-modelo-de-negocio.png",
+    "slug": "la-tarea-1-del-2019-es-reinventar-el-modelo-de-negocio"
   },
   {
     "id": "Modelo2019",
     "titulo": "La tarea # 1 del 2019 es reinventar el modelo de negocio",
     "fecha": "enero 2019",
-    "archivo": "/images/2019-01-04-la-tarea-1-del-2019-es-reinventar-el-modelo-de-negocio-2.png"
+    "archivo": "/images/2019-01-04-la-tarea-1-del-2019-es-reinventar-el-modelo-de-negocio-2.png",
+    "slug": "la-tarea-1-del-2019-es-reinventar-el-modelo-de-negocio-2"
   },
   {
     "id": "Conocerse",
     "titulo": "Educación para el siglo XXI",
     "fecha": "diciembre 2018",
-    "archivo": "/images/2018-12-31-educacion-para-el-siglo-xxi.png"
+    "archivo": "/images/2018-12-31-educacion-para-el-siglo-xxi.png",
+    "slug": "educacion-para-el-siglo-xxi"
   },
   {
     "id": "No+Mentiras",
     "titulo": "Tolerancia cero a la mentira",
     "fecha": "diciembre 2018",
-    "archivo": "/images/2018-12-22-tolerancia-cero-a-la-mentira.png"
+    "archivo": "/images/2018-12-22-tolerancia-cero-a-la-mentira.png",
+    "slug": "tolerancia-cero-a-la-mentira"
   },
   {
     "id": "SinModeloSinFuturo",
     "titulo": "Sin nuevo modelo de negocios no hay futuro",
     "fecha": "diciembre 2018",
-    "archivo": "/images/2018-12-22-sin-nuevo-modelo-de-negocios-no-hay-futuro.png"
+    "archivo": "/images/2018-12-22-sin-nuevo-modelo-de-negocios-no-hay-futuro.png",
+    "slug": "sin-nuevo-modelo-de-negocios-no-hay-futuro"
   },
   {
     "id": "Emociones Resumen",
     "titulo": "Recomendaciones de la neurociencia para liderar tus emociones",
     "fecha": "noviembre 2018",
-    "archivo": "/images/2018-11-14-recomendaciones-de-la-neurociencia-para-liderar-tus.png"
+    "archivo": "/images/2018-11-14-recomendaciones-de-la-neurociencia-para-liderar-tus.png",
+    "slug": "recomendaciones-de-la-neurociencia-para-liderar-tus"
   },
   {
     "id": "Emociones",
     "titulo": "Inteligencia Emocional: La neurociencia le dio la razón a tu mamá",
     "fecha": "noviembre 2018",
-    "archivo": "/images/2018-11-13-inteligencia-emocional-la-neurociencia-le-dio-la-razon-a-tu.png"
+    "archivo": "/images/2018-11-13-inteligencia-emocional-la-neurociencia-le-dio-la-razon-a-tu.png",
+    "slug": "inteligencia-emocional-la-neurociencia-le-dio-la-razon-a-tu"
   },
   {
     "id": "liberalcomunista2",
     "titulo": "Liberal comunismo malentendido",
     "fecha": "octubre 2018",
-    "archivo": "/images/2018-10-25-liberal-comunismo-malentendido.png"
+    "archivo": "/images/2018-10-25-liberal-comunismo-malentendido.png",
+    "slug": "liberal-comunismo-malentendido"
   },
   {
     "id": "liberalcomunista",
     "titulo": "Liberal comunista o valor compartido",
     "fecha": "octubre 2018",
-    "archivo": "/images/2018-10-23-liberal-comunista-o-valor-compartido.png"
+    "archivo": "/images/2018-10-23-liberal-comunista-o-valor-compartido.png",
+    "slug": "liberal-comunista-o-valor-compartido"
   },
   {
     "id": "reputaciónp1",
@@ -795,115 +923,134 @@
     "id": "postverdad",
     "titulo": "Los sapiens prefieren el poder que la verdad",
     "fecha": "septiembre 2018",
-    "archivo": "/images/2018-09-26-los-sapiens-prefieren-el-poder-que-la-verdad.png"
+    "archivo": "/images/2018-09-26-los-sapiens-prefieren-el-poder-que-la-verdad.png",
+    "slug": "los-sapiens-prefieren-el-poder-que-la-verdad"
   },
   {
     "id": "Confianza Resumen",
     "titulo": "Redes de confianza en el mundo digital",
     "fecha": "septiembre 2018",
-    "archivo": "/images/2018-09-25-redes-de-confianza-en-el-mundo-digital.png"
+    "archivo": "/images/2018-09-25-redes-de-confianza-en-el-mundo-digital.png",
+    "slug": "redes-de-confianza-en-el-mundo-digital"
   },
   {
     "id": "Confianza",
     "titulo": "Estrategia fundadas en redes de confianza",
     "fecha": "septiembre 2018",
-    "archivo": "/images/2018-09-24-estrategia-fundadas-en-redes-de-confianza.png"
+    "archivo": "/images/2018-09-24-estrategia-fundadas-en-redes-de-confianza.png",
+    "slug": "estrategia-fundadas-en-redes-de-confianza"
   },
   {
     "id": "Inversión ya",
     "titulo": "¿Qué esperan para invertir?",
     "fecha": "agosto 2018",
-    "archivo": "/images/2018-08-10-que-esperan-para-invertir.png"
+    "archivo": "/images/2018-08-10-que-esperan-para-invertir.png",
+    "slug": "que-esperan-para-invertir"
   },
   {
     "id": "Gerentes Estrategas Resumen",
     "titulo": "¿Cuántos gerentes generales chilenos dedican un día a la semana a la estrategia? (resumen)",
     "fecha": "agosto 2018",
-    "archivo": "/images/2018-08-06-cuantos-gerentes-generales-chilenos-dedican-un-dia-a-la.png"
+    "archivo": "/images/2018-08-06-cuantos-gerentes-generales-chilenos-dedican-un-dia-a-la.png",
+    "slug": "cuantos-gerentes-generales-chilenos-dedican-un-dia-a-la"
   },
   {
     "id": "Gerentes Estrategas",
     "titulo": "¿Cuántos gerentes generales chilenos dedican un día a la semana a la estrategia?",
     "fecha": "agosto 2018",
-    "archivo": "/images/2018-08-06-cuantos-gerentes-generales-chilenos-dedican-un-dia-a-la-2.png"
+    "archivo": "/images/2018-08-06-cuantos-gerentes-generales-chilenos-dedican-un-dia-a-la-2.png",
+    "slug": "cuantos-gerentes-generales-chilenos-dedican-un-dia-a-la-2"
   },
   {
     "id": "Transformacion Digital",
     "titulo": "Transformación digital",
     "fecha": "julio 2018",
-    "archivo": "/images/2018-07-15-transformacion-digital.png"
+    "archivo": "/images/2018-07-15-transformacion-digital.png",
+    "slug": "transformacion-digital"
   },
   {
     "id": "Silicon Valley Resumen",
     "titulo": "La cultura de negocios que la lleva: lo que está in y lo que está out en el Silicon Valley (resumen)",
     "fecha": "junio 2018",
-    "archivo": "/images/2018-06-19-la-cultura-de-negocios-que-la-lleva-lo-que-esta-in-y-lo-que.png"
+    "archivo": "/images/2018-06-19-la-cultura-de-negocios-que-la-lleva-lo-que-esta-in-y-lo-que.png",
+    "slug": "2018-06-19-la-cultura-de-negocios-que-la-lleva-lo-que-esta-in-y-lo-que"
   },
   {
     "id": "Silicon Valley",
     "titulo": "La cultura de negocios que la lleva: lo que está in y lo que está out en el Silicon Valley",
     "fecha": "junio 2018",
-    "archivo": "/images/2018-06-18-la-cultura-de-negocios-que-la-lleva-lo-que-esta-in-y-lo-que.png"
+    "archivo": "/images/2018-06-18-la-cultura-de-negocios-que-la-lleva-lo-que-esta-in-y-lo-que.png",
+    "slug": "2018-06-18-la-cultura-de-negocios-que-la-lleva-lo-que-esta-in-y-lo-que"
   },
   {
     "id": "estrategia en TV Resumen",
     "titulo": "Componentes de una estrategia para cambiar la suerte del 13 y TVN (resumen)",
     "fecha": "mayo 2018",
-    "archivo": "/images/2018-05-02-componentes-de-una-estrategia-para-cambiar-la-suerte-del-13.png"
+    "archivo": "/images/2018-05-02-componentes-de-una-estrategia-para-cambiar-la-suerte-del-13.png",
+    "slug": "componentes-de-una-estrategia-para-cambiar-la-suerte-del-13"
   },
   {
     "id": "estrategia en TV",
     "titulo": "Componentes de una estrategia para cambiar la suerte del 13 y TVN",
     "fecha": "mayo 2018",
-    "archivo": "/images/2018-05-02-componentes-de-una-estrategia-para-cambiar-la-suerte-del-2.png"
+    "archivo": "/images/2018-05-02-componentes-de-una-estrategia-para-cambiar-la-suerte-del-2.png",
+    "slug": "componentes-de-una-estrategia-para-cambiar-la-suerte-del-2"
   },
   {
     "id": "felicidad resumen",
     "titulo": "La felicidad y la prosperidad dependen de conexiones virtuosas (resumen)",
     "fecha": "marzo 2018",
-    "archivo": "/images/2018-03-15-la-felicidad-y-la-prosperidad-dependen-de-conexiones.png"
+    "archivo": "/images/2018-03-15-la-felicidad-y-la-prosperidad-dependen-de-conexiones.png",
+    "slug": "2018-03-15-la-felicidad-y-la-prosperidad-dependen-de-conexiones"
   },
   {
     "id": "felicidad",
     "titulo": "La felicidad y la prosperidad dependen de conexiones virtuosas",
     "fecha": "marzo 2018",
-    "archivo": "/images/2018-03-14-la-felicidad-y-la-prosperidad-dependen-de-conexiones.png"
+    "archivo": "/images/2018-03-14-la-felicidad-y-la-prosperidad-dependen-de-conexiones.png",
+    "slug": "2018-03-14-la-felicidad-y-la-prosperidad-dependen-de-conexiones"
   },
   {
     "id": "notarios",
     "titulo": "Más notarios, con más tecnología ",
     "fecha": "marzo 2018",
-    "archivo": "/images/2018-02-18-mas-notarios-con-mas-tecnologia.png"
+    "archivo": "/images/2018-02-18-mas-notarios-con-mas-tecnologia.png",
+    "slug": "mas-notarios-con-mas-tecnologia"
   },
   {
     "id": "la-ruta-digital-al-desarrollo",
     "titulo": "La ruta digital al desarrollo",
     "fecha": "enero 2018",
-    "archivo": "/images/2018-01-31-la-ruta-digital-al-desarrollo.png"
+    "archivo": "/images/2018-01-31-la-ruta-digital-al-desarrollo.png",
+    "slug": "la-ruta-digital-al-desarrollo"
   },
   {
     "id": "futuro-digital-apocalypse-now-o-ruta-al-desarrollo",
     "titulo": "Futuro digital: Apocalypse now o ruta al desarrollo",
     "fecha": "enero 2018",
-    "archivo": "/images/2018-01-30-futuro-digital-apocalypse-now-o-ruta-al-desarrollo.png"
+    "archivo": "/images/2018-01-30-futuro-digital-apocalypse-now-o-ruta-al-desarrollo.png",
+    "slug": "futuro-digital-apocalypse-now-o-ruta-al-desarrollo"
   },
   {
     "id": "a-ponerse-las-pilas",
     "titulo": "A ponerse la pilas del crecimiento",
     "fecha": "diciembre 2017",
-    "archivo": "/images/2017-12-28-a-ponerse-la-pilas-del-crecimiento.png"
+    "archivo": "/images/2017-12-28-a-ponerse-la-pilas-del-crecimiento.png",
+    "slug": "a-ponerse-la-pilas-del-crecimiento"
   },
   {
     "id": "el-dia-despues Resumen",
     "titulo": "El día después, ¿qué estrategia seguir ahora? (resumen)",
     "fecha": "diciembre 2017",
-    "archivo": "/images/2017-12-18-el-dia-despues-que-estrategia-seguir-ahora-resumen.png"
+    "archivo": "/images/2017-12-18-el-dia-despues-que-estrategia-seguir-ahora-resumen.png",
+    "slug": "el-dia-despues-que-estrategia-seguir-ahora-resumen"
   },
   {
     "id": "el-dia-despues",
     "titulo": "El día después, ¿qué estrategia seguir ahora?",
     "fecha": "diciembre 2017",
-    "archivo": "/images/2017-12-18-el-dia-despues-que-estrategia-seguir-ahora.png"
+    "archivo": "/images/2017-12-18-el-dia-despues-que-estrategia-seguir-ahora.png",
+    "slug": "el-dia-despues-que-estrategia-seguir-ahora"
   },
   {
     "id": "en-la-mesa",
@@ -915,114 +1062,133 @@
     "id": "y-la-estrategia-de-tvn",
     "titulo": "¿Y la estrategia de TVN?",
     "fecha": "noviembre 2017",
-    "archivo": "/images/2017-11-10-y-la-estrategia-de-tvn.png"
+    "archivo": "/images/2017-11-10-y-la-estrategia-de-tvn.png",
+    "slug": "y-la-estrategia-de-tvn"
   },
   {
     "id": "tvn-con-estrategia Resumen",
     "titulo": "TVN: Con estrategia no habría perdido US$ 80 millones (resumen)",
     "fecha": "noviembre 2017",
-    "archivo": "/images/2017-11-03-tvn-con-estrategia-no-habria-perdido-us-80-millones-resumen.png"
+    "archivo": "/images/2017-11-03-tvn-con-estrategia-no-habria-perdido-us-80-millones-resumen.png",
+    "slug": "tvn-con-estrategia-no-habria-perdido-us-80-millones-resumen"
   },
   {
     "id": "tvn-con-estrategia",
     "titulo": "TVN: Con estrategia no habría perdido US$ 80 millones",
     "fecha": "noviembre 2017",
-    "archivo": "/images/2017-11-02-tvn-con-estrategia-no-habria-perdido-us-80-millones.png"
+    "archivo": "/images/2017-11-02-tvn-con-estrategia-no-habria-perdido-us-80-millones.png",
+    "slug": "tvn-con-estrategia-no-habria-perdido-us-80-millones"
   },
   {
     "id": "la-ventaja-competitiva",
     "titulo": "La ventaja competitiva de los sapiens",
     "fecha": "octubre 2017",
-    "archivo": "/images/2017-10-29-la-ventaja-competitiva-de-los-sapiens.png"
+    "archivo": "/images/2017-10-29-la-ventaja-competitiva-de-los-sapiens.png",
+    "slug": "la-ventaja-competitiva-de-los-sapiens"
   },
   {
     "id": "la-agenda-proetica Resumen",
     "titulo": "La agenda proética requiere una procrecimiento en cada empresa (resumen)",
     "fecha": "septiembre 2017",
-    "archivo": "/images/2017-09-26-la-agenda-proetica-requiere-una-procrecimiento-en-cada.png"
+    "archivo": "/images/2017-09-26-la-agenda-proetica-requiere-una-procrecimiento-en-cada.png",
+    "slug": "2017-09-26-la-agenda-proetica-requiere-una-procrecimiento-en-cada"
   },
   {
     "id": "la-agenda-proetica",
     "titulo": "La agenda proética requiere una procrecimiento en cada empresa",
     "fecha": "septiembre 2017",
-    "archivo": "/images/2017-09-25-la-agenda-proetica-requiere-una-procrecimiento-en-cada.png"
+    "archivo": "/images/2017-09-25-la-agenda-proetica-requiere-una-procrecimiento-en-cada.png",
+    "slug": "2017-09-25-la-agenda-proetica-requiere-una-procrecimiento-en-cada"
   },
   {
     "id": "vivir-silicon-valley Resumen",
     "titulo": "Hay que vivir el Silicon Valley",
     "fecha": "agosto 2017",
-    "archivo": "/images/2017-08-15-hay-que-vivir-el-silicon-valley.png"
+    "archivo": "/images/2017-08-15-hay-que-vivir-el-silicon-valley.png",
+    "slug": "hay-que-vivir-el-silicon-valley"
   },
   {
     "id": "vivir-silicon-valley",
     "titulo": "Inspirador viaje de estudio a Silicon Valley",
     "fecha": "agosto 2017",
-    "archivo": "/images/2017-08-14-inspirador-viaje-de-estudio-a-silicon-valley.png"
+    "archivo": "/images/2017-08-14-inspirador-viaje-de-estudio-a-silicon-valley.png",
+    "slug": "inspirador-viaje-de-estudio-a-silicon-valley"
   },
   {
     "id": "preparense-para-crecer",
     "titulo": "Prepárense para crecer invirtiendo en círculos virtuosos",
     "fecha": "junio 2017",
-    "archivo": "/images/2017-06-18-preparense-para-crecer-invirtiendo-en-circulos-virtuosos.png"
+    "archivo": "/images/2017-06-18-preparense-para-crecer-invirtiendo-en-circulos-virtuosos.png",
+    "slug": "preparense-para-crecer-invirtiendo-en-circulos-virtuosos"
   },
   {
     "id": "empresarios-listos",
     "titulo": "Empresarios listos para crecer",
     "fecha": "mayo 2017",
-    "archivo": "/images/2017-05-18-empresarios-listos-para-crecer.png"
+    "archivo": "/images/2017-05-18-empresarios-listos-para-crecer.png",
+    "slug": "empresarios-listos-para-crecer"
   },
   {
     "id": "circulo vicioso",
     "titulo": "Las universidades pueden evitar caer en un círculo vicioso",
     "fecha": "diciembre 2016",
-    "archivo": "/images/2016-12-11-las-universidades-pueden-evitar-caer-en-un-circulo-vicioso.png"
+    "archivo": "/images/2016-12-11-las-universidades-pueden-evitar-caer-en-un-circulo-vicioso.png",
+    "slug": "las-universidades-pueden-evitar-caer-en-un-circulo-vicioso"
   },
   {
     "id": "globales",
     "titulo": "Por fin, varias empresas chilenas realmente globales",
     "fecha": "noviembre 2016",
-    "archivo": "/images/2016-11-13-por-fin-varias-empresas-chilenas-realmente-globales.png"
+    "archivo": "/images/2016-11-13-por-fin-varias-empresas-chilenas-realmente-globales.png",
+    "slug": "por-fin-varias-empresas-chilenas-realmente-globales"
   },
   {
     "id": "agrega valor",
     "titulo": "La responsabilidad de generar valor agregado recae en ti",
     "fecha": "octubre 2016",
-    "archivo": "/images/2016-10-16-la-responsabilidad-de-generar-valor-agregado-recae-en-ti.png"
+    "archivo": "/images/2016-10-16-la-responsabilidad-de-generar-valor-agregado-recae-en-ti.png",
+    "slug": "la-responsabilidad-de-generar-valor-agregado-recae-en-ti"
   },
   {
     "id": "participación",
     "titulo": "Solo los ejecutivos que participan en el diseño de la estrategia la comprenden y la adoptan",
     "fecha": "agosto 2016",
-    "archivo": "/images/2016-08-21-solo-los-ejecutivos-que-participan-en-el-diseno-de-la.png"
+    "archivo": "/images/2016-08-21-solo-los-ejecutivos-que-participan-en-el-diseno-de-la.png",
+    "slug": "solo-los-ejecutivos-que-participan-en-el-diseno-de-la"
   },
   {
     "id": "maricarmen",
     "titulo": "Son demasiado volcadas hacia los demás",
     "fecha": "agosto 2016",
-    "archivo": "/images/2016-08-16-son-demasiado-volcadas-hacia-los-demas.jpg"
+    "archivo": "/images/2016-08-16-son-demasiado-volcadas-hacia-los-demas.jpg",
+    "slug": "son-demasiado-volcadas-hacia-los-demas"
   },
   {
     "id": "O virtuosos",
     "titulo": "Instala tu negocio en círculos virtuosos de retroalimentación positiva",
     "fecha": "julio 2016",
-    "archivo": "/images/2016-07-24-instala-tu-negocio-en-circulos-virtuosos-de.png"
+    "archivo": "/images/2016-07-24-instala-tu-negocio-en-circulos-virtuosos-de.png",
+    "slug": "instala-tu-negocio-en-circulos-virtuosos-de"
   },
   {
     "id": "reglas simples",
     "titulo": "En contextos complejos se prospera con reglas simples",
     "fecha": "junio 2016",
-    "archivo": "/images/2016-06-26-en-contextos-complejos-se-prospera-con-reglas-simples.png"
+    "archivo": "/images/2016-06-26-en-contextos-complejos-se-prospera-con-reglas-simples.png",
+    "slug": "en-contextos-complejos-se-prospera-con-reglas-simples"
   },
   {
     "id": "monopolio legítimo",
     "titulo": "Hay maneras legítimas de ser monopolio",
     "fecha": "mayo 2016",
-    "archivo": "/images/2016-05-22-hay-maneras-legitimas-de-ser-monopolio.png"
+    "archivo": "/images/2016-05-22-hay-maneras-legitimas-de-ser-monopolio.png",
+    "slug": "hay-maneras-legitimas-de-ser-monopolio"
   },
   {
     "id": "Innovaciónycolusion",
     "titulo": "Innovación y colusión",
     "fecha": "noviembre 2015",
-    "archivo": "/images/2015-11-06-innovacion-y-colusion.png"
+    "archivo": "/images/2015-11-06-innovacion-y-colusion.png",
+    "slug": "innovacion-y-colusion"
   }
 ]

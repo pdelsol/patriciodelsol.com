@@ -53,8 +53,8 @@ def main():
     columnas = {c["archivo"] for c in json.loads((RAIZ / "src/_data/columnas.json").read_text())}
     rutas = sorted(p for p in ORIGEN.rglob("*") if p.suffix.lower() in EXTS and DESTINO not in p.parents)
     for p in rutas:
-        if "favicon" in p.name:
-            continue
+        if "favicon" in p.name or p.name.startswith("icono-") or "og" in p.relative_to(ORIGEN).parts[:-1]:
+            continue  # íconos y tarjetas para redes ya están optimizados
         rel, info, hecho = procesar(p, previo, columnas)
         datos[rel] = info
         nuevos += hecho

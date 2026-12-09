@@ -32,7 +32,7 @@
   --color-marino-900: #003d51;
   --color-marino-800: #0b4c62;
   --color-marino-700: #145b73;
-  --color-celeste-600: #2f8eaa;
+  --color-celeste-600: #1f7891; /* oscurecido para contraste AA sobre blanco */
   --color-celeste-500: #46a8c4;
   --color-celeste-300: #8fd0e3;
   --color-celeste-200: #bfe6f1;
@@ -41,7 +41,7 @@
   --color-tinta-900: #1f2a2e;
   --color-tinta-700: #3d4a4e;
   --color-tinta-600: #5b676a;
-  --color-tinta-500: #717171;
+  --color-tinta-500: #6b6b6b;
   --color-gris-100: #f2f4f4;
 
   --container-lectura: 46rem;
@@ -82,10 +82,10 @@
 @layer components {
   /* Botones */
   .btn-primario {
-    @apply btn bg-celeste-500 text-white shadow-sm hover:bg-celeste-600 hover:shadow-md active:scale-[0.98];
+    @apply btn bg-celeste-600 text-white shadow-sm hover:bg-marino-900 hover:shadow-md active:scale-[0.98];
   }
   .btn-secundario {
-    @apply btn border border-celeste-500 text-celeste-600 hover:bg-celeste-500 hover:text-white active:scale-[0.98];
+    @apply btn border border-celeste-500 text-celeste-600 hover:bg-celeste-600 hover:text-white active:scale-[0.98];
   }
   .btn-claro {
     @apply btn bg-white/95 text-marino-900 shadow-sm hover:bg-white hover:shadow-md active:scale-[0.98];

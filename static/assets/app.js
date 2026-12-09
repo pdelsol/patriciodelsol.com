@@ -159,7 +159,11 @@
       const a = $("[data-ver]", li);
       const lista = visibles();
       actual = lista.indexOf(li);
-      img.src = a.getAttribute("href");
+      const fuente = a.dataset.img || a.getAttribute("href");
+      if (img.getAttribute("src") !== fuente) {
+        img.style.visibility = "hidden"; // no mostrar la nueva con el tamaño de la anterior
+        img.src = fuente;
+      }
       img.alt = $("[data-titulo]", li).textContent.trim();
       titulo.textContent = img.alt;
       abrirEn.href = a.href;
@@ -184,7 +188,8 @@
       img.classList.toggle("cursor-zoom-out", on);
       zona.classList.toggle("justify-center", !on);
     };
-    img.addEventListener("load", () => setZoom(false));
+    img.addEventListener("load", () => { setZoom(false); img.style.visibility = ""; });
+    img.addEventListener("error", () => { img.style.visibility = ""; });
     img.addEventListener("click", (e) => {
       const r = img.getBoundingClientRect();
       const fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
@@ -229,6 +234,23 @@
       setTimeout(() => mostrar(destino), 250);
     }
   }
+
+  /* ---------- Copiar link ---------- */
+  $$("[data-copiar]").forEach((b) => {
+    b.addEventListener("click", async () => {
+      const url = b.dataset.copiar;
+      try {
+        if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+          await navigator.share({ title: document.title, url });
+          return;
+        }
+        await navigator.clipboard.writeText(url);
+        const t = b.textContent;
+        b.textContent = "¡Link copiado!";
+        setTimeout(() => (b.textContent = t), 2000);
+      } catch (e) { /* el usuario canceló */ }
+    });
+  });
 
   /* ---------- Formulario ---------- */
   $$("[data-formulario]").forEach((form) => {

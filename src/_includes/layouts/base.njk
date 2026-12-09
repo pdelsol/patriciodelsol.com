@@ -6,18 +6,32 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 	<title>{% if titulo %}{{ titulo | striptags }} · {% endif %}{{ sitio.nombre }} – {{ sitio.subtitulo }}</title>
-	<meta name="description" content="{{ descripcion or 'Patricio del Sol G., PhD Stanford University. Profesor, investigador y consultor en estrategia y evaluación de proyectos.' }}">
+	{%- set descMeta = descripcion or 'Patricio del Sol G., PhD Stanford University. Profesor, investigador y consultor en estrategia y evaluación de proyectos.' %}
+	{%- set tituloMeta = (titulo | textoPlano) if titulo else sitio.nombre + ' – ' + sitio.subtitulo %}
+	{%- set imgMeta = page.url | ogImagen(ogImagen, hero) %}
+	<meta name="description" content="{{ descMeta }}">
 	<link rel="canonical" href="{{ sitio.url }}{{ page.url }}">
 	<meta name="theme-color" content="#003d51">
-	<meta property="og:type" content="website">
+	<meta property="og:type" content="{{ tipoOg or 'website' }}">
 	<meta property="og:locale" content="es_CL">
 	<meta property="og:site_name" content="{{ sitio.nombre }}">
-	<meta property="og:title" content="{{ (titulo | striptags) if titulo else sitio.nombre }}">
+	<meta property="og:title" content="{{ tituloMeta }}">
+	<meta property="og:description" content="{{ descMeta }}">
 	<meta property="og:url" content="{{ sitio.url }}{{ page.url }}">
-	{% if hero %}<meta property="og:image" content="{{ sitio.url }}{{ hero }}">{% endif %}
+	<meta property="og:image" content="{{ imgMeta }}">
+	{%- if imgMeta.endsWith('.jpg') and '/og/' in imgMeta %}
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	{%- endif %}
 	<meta name="twitter:card" content="summary_large_image">
-	<link rel="icon" href="/images/2018-06-29-faviconpdelsol.png" sizes="32x32">
-	<link rel="apple-touch-icon" href="/images/2018-06-29-faviconpdelsol.png">
+	<meta name="twitter:site" content="@PatricioDelSol">
+	<meta name="twitter:title" content="{{ tituloMeta }}">
+	<meta name="twitter:description" content="{{ descMeta }}">
+	<meta name="twitter:image" content="{{ imgMeta }}">
+	<link rel="icon" href="/favicon.ico" sizes="48x48">
+	<link rel="icon" href="/images/icono-96.png" type="image/png" sizes="96x96">
+	<link rel="apple-touch-icon" href="/images/icono-180.png">
+	<link rel="manifest" href="/site.webmanifest">
 	<link rel="preload" href="/fonts/open-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 	{%- set imgPrincipal = precarga or hero %}
 	{%- if imgPrincipal and (imgPrincipal | srcset) %}
@@ -87,7 +101,7 @@
 	</main>
 
 	{# Contacto #}
-	<section class="bg-marino-950 text-white" aria-labelledby="titulo-contacto">
+	<section id="contacto" class="scroll-mt-16 bg-marino-950 text-white" aria-labelledby="titulo-contacto">
 		<div class="mx-auto max-w-6xl px-6 py-16 sm:px-10 lg:py-20">
 			<div class="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
 				<div>
@@ -116,5 +130,8 @@
 </div>
 
 <button type="button" class="fixed right-4 bottom-4 z-30 inline-flex size-12 translate-y-4 items-center justify-center rounded-full bg-marino-900 text-white opacity-0 shadow-lg transition duration-300 hover:bg-celeste-500 sm:right-6 sm:bottom-6" aria-label="Volver arriba" data-arriba hidden>{{ icono("arriba") }}</button>
+{% include "datos-estructurados.njk" %}
+{# Estadísticas de visitas: Cloudflare Web Analytics (sin cookies) #}
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "93d016361edf43a2a6bd557bac80670e"}'></script>
 </body>
 </html>

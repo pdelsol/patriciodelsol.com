@@ -196,3 +196,10 @@
 /wp-content/uploads/2026/11/20261117Huang.jpg /images/2026-11-17-la-mente-de-jensen-huang.jpg 301
 /wp-content/uploads/2026/12/Portada-1.jpg /images/2026-12-02-portada-1.jpg 301
 /wp-content/uploads/2026/12/Trilogia-2.jpg /images/2026-12-02-trilogia-2.jpg 301
+
+# Rutas de WordPress que ya no existen
+/wp-admin/* / 301
+/wp-login.php / 301
+/feed/* / 301
+/feed / 301
+/comments/feed/* / 301

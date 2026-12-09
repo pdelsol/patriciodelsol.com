@@ -27,10 +27,23 @@ Agregar `{ "num": 17, "titulo": "…", "url": "/17-…/", "youtube": "ID_DEL_VID
 ### Agregar una columna nueva
 
 1. Subir la imagen a `static/images/` con nombre `AAAA-MM-DD-titulo.jpg`.
-2. Agregar al **comienzo** de `src/_data/columnas.json`:
+2. Agregar al **comienzo** de `src/_data/columnas.json` (el `slug` es la dirección de su página, `/en-los-medios/<slug>/`):
    ```json
-   { "id": "NombreCorto", "titulo": "Título de la columna", "fecha": "diciembre 2026", "archivo": "/images/2026-12-06-titulo.jpg" },
+   { "id": "NombreCorto", "titulo": "Título de la columna", "fecha": "diciembre 2026", "archivo": "/images/2026-12-06-titulo.jpg", "slug": "titulo" },
    ```
+3. Generar sus versiones livianas, su texto y su imagen para redes (ver abajo).
+
+### Imágenes, texto de las columnas y vistas previas
+
+Después de agregar o cambiar imágenes, correr (requiere Python con Pillow, y `tesseract-ocr` + `tesseract-ocr-spa` para el texto):
+
+```
+python3 scripts/optimizar_imagenes.py   # versiones WebP en static/images/opt + src/_data/imagenes.json
+python3 scripts/transcribir_columnas.py # texto de cada recorte (OCR) en src/_data/textos.json
+python3 scripts/generar_og.py           # imágenes para compartir en static/images/og
+```
+
+Cada script procesa solo lo que falta. Los originales de `static/images/` no se tocan (los links antiguos siguen funcionando).
 
 ### Probar en el computador
 

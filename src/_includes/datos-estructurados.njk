@@ -1,0 +1,24 @@
+{#- Datos estructurados (schema.org) para buscadores -#}
+{%- set persona = {
+  "@type": "Person",
+  "@id": sitio.url + "/#persona",
+  "name": "Patricio del Sol G.",
+  "alternateName": "Patricio del Sol",
+  "url": sitio.url + "/",
+  "image": sitio.url + "/images/icono-192.png",
+  "jobTitle": "Profesor, investigador y consultor en estrategia y evaluación de proyectos",
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Stanford University" },
+    { "@type": "CollegeOrUniversity", "name": "Pontificia Universidad Católica de Chile" }
+  ],
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Pontificia Universidad Católica de Chile" },
+  "knowsAbout": ["Estrategia de negocios", "Evaluación de proyectos", "Valorización de empresas", "Efecto red"],
+  "sameAs": sitio.redes | map("url")
+} %}
+{%- if page.url == "/" %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@graph": [persona, { "@type": "WebSite", "@id": sitio.url + "/#sitio", "url": sitio.url + "/", "name": sitio.nombre + " – " + sitio.subtitulo, "inLanguage": "es", "publisher": { "@id": sitio.url + "/#persona" } }] } | dump | safe }}</script>
+{%- elif libro %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "Book", "name": titulo | textoPlano, "description": descripcion, "url": sitio.url + page.url, "image": sitio.url + (libro.portada | webp(800)), "inLanguage": "es", "author": persona, "sameAs": libro.amazon } | dump | safe }}</script>
+{%- elif l and l.num == 1 %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "Course", "name": "Clases de " + l.curso.nombre, "description": "Curso en video de " + l.curso.nombre + " dictado por Patricio del Sol G., PhD Stanford, en " + (l.curso.lecciones | length) + " clases.", "url": sitio.url + page.url, "inLanguage": "es", "isAccessibleForFree": true, "provider": persona } | dump | safe }}</script>
+{%- endif %}
